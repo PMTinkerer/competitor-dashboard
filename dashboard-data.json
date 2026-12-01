@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-22",
-  "total_properties": 1295,
+  "generated": "2026-12-01",
+  "total_properties": 1297,
   "total_competitors": 27,
   "current": [
     {
       "competitor": "Vacasa",
       "platform": "vacasa",
-      "count": 109,
-      "with_address": 108,
-      "with_bedrooms": 109,
-      "total_bedrooms": 325,
-      "estimated_total_bedrooms": 325,
+      "count": 112,
+      "with_address": 110,
+      "with_bedrooms": 112,
+      "total_bedrooms": 340,
+      "estimated_total_bedrooms": 340,
       "avg_bedrooms": 3.0,
       "cities": [
         "Arundel",
@@ -59,11 +59,11 @@
     {
       "competitor": "Evolve Vacation Rentals",
       "platform": "evolve",
-      "count": 73,
-      "with_address": 73,
+      "count": 74,
+      "with_address": 74,
       "with_bedrooms": 53,
       "total_bedrooms": 155,
-      "estimated_total_bedrooms": 213,
+      "estimated_total_bedrooms": 216,
       "avg_bedrooms": 2.9,
       "cities": [
         "Arundel",
@@ -82,29 +82,14 @@
       "is_us": false
     },
     {
-      "competitor": "Sand Dollar Real Estate",
-      "platform": "jeanknapp_custom",
-      "count": 70,
-      "with_address": 70,
-      "with_bedrooms": 70,
-      "total_bedrooms": 198,
-      "estimated_total_bedrooms": 198,
-      "avg_bedrooms": 2.8,
-      "cities": [
-        "Biddeford",
-        "Kennebunkport"
-      ],
-      "is_us": false
-    },
-    {
       "competitor": "Maine Seaside Rentals",
       "platform": "maineseaside_custom",
-      "count": 68,
-      "with_address": 51,
-      "with_bedrooms": 19,
-      "total_bedrooms": 58,
-      "estimated_total_bedrooms": 208,
-      "avg_bedrooms": 3.1,
+      "count": 71,
+      "with_address": 52,
+      "with_bedrooms": 21,
+      "total_bedrooms": 69,
+      "estimated_total_bedrooms": 233,
+      "avg_bedrooms": 3.3,
       "cities": [
         "#3 Biddeford Pool",
         "Biddeford",
@@ -113,13 +98,28 @@
       "is_us": false
     },
     {
+      "competitor": "Sand Dollar Real Estate",
+      "platform": "jeanknapp_custom",
+      "count": 69,
+      "with_address": 69,
+      "with_bedrooms": 69,
+      "total_bedrooms": 191,
+      "estimated_total_bedrooms": 191,
+      "avg_bedrooms": 2.8,
+      "cities": [
+        "Biddeford",
+        "Kennebunkport"
+      ],
+      "is_us": false
+    },
+    {
       "competitor": "Anchor Real Estate Rentals",
       "platform": "lodgify",
-      "count": 57,
-      "with_address": 56,
-      "with_bedrooms": 56,
-      "total_bedrooms": 213,
-      "estimated_total_bedrooms": 217,
+      "count": 56,
+      "with_address": 55,
+      "with_bedrooms": 55,
+      "total_bedrooms": 209,
+      "estimated_total_bedrooms": 213,
       "avg_bedrooms": 3.8,
       "cities": [
         "Kittery",
@@ -147,24 +147,6 @@
       "is_us": false
     },
     {
-      "competitor": "Coastline Vacation Rentals",
-      "platform": "ownerrez",
-      "count": 54,
-      "with_address": 54,
-      "with_bedrooms": 54,
-      "total_bedrooms": 183,
-      "estimated_total_bedrooms": 183,
-      "avg_bedrooms": 3.4,
-      "cities": [
-        "Biddeford",
-        "Kennebunk",
-        "Kennebunkport",
-        "Ogunquit",
-        "Wells"
-      ],
-      "is_us": false
-    },
-    {
       "competitor": "Salt & Shine Vacation Rentals",
       "platform": "ownerrez",
       "count": 54,
@@ -178,6 +160,24 @@
         "Ogunquit",
         "Wells",
         "York"
+      ],
+      "is_us": false
+    },
+    {
+      "competitor": "Coastline Vacation Rentals",
+      "platform": "ownerrez",
+      "count": 53,
+      "with_address": 53,
+      "with_bedrooms": 53,
+      "total_bedrooms": 178,
+      "estimated_total_bedrooms": 178,
+      "avg_bedrooms": 3.4,
+      "cities": [
+        "Biddeford",
+        "Kennebunk",
+        "Kennebunkport",
+        "Ogunquit",
+        "Wells"
       ],
       "is_us": false
     },
@@ -446,21 +446,6 @@
       "is_us": false
     },
     {
-      "competitor": "Kennebunk Beach Realty",
-      "platform": "guesty",
-      "count": 20,
-      "with_address": 20,
-      "with_bedrooms": 20,
-      "total_bedrooms": 74,
-      "estimated_total_bedrooms": 74,
-      "avg_bedrooms": 3.7,
-      "cities": [
-        "Kennebunk",
-        "Kennebunkport"
-      ],
-      "is_us": false
-    },
-    {
       "competitor": "Maine Street Property Management",
       "platform": "hostaway",
       "count": 19,
@@ -473,6 +458,21 @@
         "Ogunquit",
         "Wells",
         "York"
+      ],
+      "is_us": false
+    },
+    {
+      "competitor": "Kennebunk Beach Realty",
+      "platform": "guesty",
+      "count": 18,
+      "with_address": 18,
+      "with_bedrooms": 18,
+      "total_bedrooms": 62,
+      "estimated_total_bedrooms": 62,
+      "avg_bedrooms": 3.4,
+      "cities": [
+        "Kennebunk",
+        "Kennebunkport"
       ],
       "is_us": false
     }
@@ -1358,28 +1358,49 @@
       "TopHost Vacation Rentals": 30,
       "Vacasa": 109,
       "Grand Welcome (Our Company)": 51
+    },
+    "2026-12-01": {
+      "Anchor Real Estate Rentals": 56,
+      "Coastal Getaways": 32,
+      "Coastline Vacation Rentals": 53,
+      "Evolve Vacation Rentals": 74,
+      "Garnsey Brothers": 90,
+      "Goose Rocks Beach Rentals": 49,
+      "Jean Knapp Rentals": 47,
+      "KMA Property Group": 49,
+      "KPort Concierge": 45,
+      "Kennebunk Beach Realty": 18,
+      "Maine Seaside Rentals": 71,
+      "Maine Street Property Management": 19,
+      "Ocean Dreams Maine": 34,
+      "Ogunquit Rental Properties": 34,
+      "Sand Dollar Real Estate": 69,
+      "Seashore Property Management": 21,
+      "TopHost Vacation Rentals": 30,
+      "Vacasa": 112,
+      "Grand Welcome (Our Company)": 51
     }
   },
   "trends": {
-    "latest_date": "2026-11-22",
+    "latest_date": "2026-12-01",
     "comparison_dates": {
-      "week_ago": "2026-11-08",
+      "week_ago": "2026-11-15",
       "month_ago": "2026-10-18",
       "first": "2026-03-18"
     },
     "entities": {
       "Anchor Real Estate Rentals": {
-        "current": 57,
+        "current": 56,
         "wow_prev": 57,
-        "wow_change": 0,
-        "wow_pct": 0.0,
+        "wow_change": -1,
+        "wow_pct": -1.8,
         "mom_prev": 52,
-        "mom_change": 5,
-        "mom_pct": 9.6,
+        "mom_change": 4,
+        "mom_pct": 7.7,
         "first_date": "2026-03-18",
         "first": 47,
-        "all_time_change": 10,
-        "all_time_pct": 21.3,
+        "all_time_change": 9,
+        "all_time_pct": 19.1,
         "trend": "growing"
       },
       "Bayley Vacation Rentals": {
@@ -1411,18 +1432,18 @@
         "trend": "stable"
       },
       "Coastline Vacation Rentals": {
-        "current": 54,
-        "wow_prev": 53,
-        "wow_change": 1,
-        "wow_pct": 1.9,
+        "current": 53,
+        "wow_prev": 54,
+        "wow_change": -1,
+        "wow_pct": -1.9,
         "mom_prev": 53,
-        "mom_change": 1,
-        "mom_pct": 1.9,
+        "mom_change": 0,
+        "mom_pct": 0.0,
         "first_date": "2026-03-18",
         "first": 49,
-        "all_time_change": 5,
-        "all_time_pct": 10.2,
-        "trend": "growing"
+        "all_time_change": 4,
+        "all_time_pct": 8.2,
+        "trend": "stable"
       },
       "Garnsey Brothers": {
         "current": 90,
@@ -1467,38 +1488,38 @@
         "trend": "declining"
       },
       "Kennebunk Beach Realty": {
-        "current": 20,
+        "current": 18,
         "wow_prev": 20,
-        "wow_change": 0,
-        "wow_pct": 0.0,
+        "wow_change": -2,
+        "wow_pct": -10.0,
         "mom_prev": 20,
-        "mom_change": 0,
-        "mom_pct": 0.0,
+        "mom_change": -2,
+        "mom_pct": -10.0,
         "first_date": "2026-03-18",
         "first": 19,
-        "all_time_change": 1,
-        "all_time_pct": 5.3,
-        "trend": "stable"
+        "all_time_change": -1,
+        "all_time_pct": -5.3,
+        "trend": "declining"
       },
       "Maine Seaside Rentals": {
-        "current": 68,
-        "wow_prev": 65,
-        "wow_change": 3,
-        "wow_pct": 4.6,
+        "current": 71,
+        "wow_prev": 66,
+        "wow_change": 5,
+        "wow_pct": 7.6,
         "mom_prev": 72,
-        "mom_change": -4,
-        "mom_pct": -5.6,
+        "mom_change": -1,
+        "mom_pct": -1.4,
         "first_date": "2026-03-18",
         "first": 77,
-        "all_time_change": -9,
-        "all_time_pct": -11.7,
+        "all_time_change": -6,
+        "all_time_pct": -7.8,
         "trend": "declining"
       },
       "Maine Street Property Management": {
         "current": 19,
-        "wow_prev": 18,
-        "wow_change": 1,
-        "wow_pct": 5.6,
+        "wow_prev": 19,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 21,
         "mom_change": -2,
         "mom_pct": -9.5,
@@ -1551,17 +1572,17 @@
         "trend": "declining"
       },
       "Sand Dollar Real Estate": {
-        "current": 70,
-        "wow_prev": 70,
+        "current": 69,
+        "wow_prev": 69,
         "wow_change": 0,
         "wow_pct": 0.0,
         "mom_prev": 72,
-        "mom_change": -2,
-        "mom_pct": -2.8,
+        "mom_change": -3,
+        "mom_pct": -4.2,
         "first_date": "2026-03-18",
         "first": 72,
-        "all_time_change": -2,
-        "all_time_pct": -2.8,
+        "all_time_change": -3,
+        "all_time_pct": -4.2,
         "trend": "declining"
       },
       "Seagrass Property Rentals": {
@@ -1607,38 +1628,38 @@
         "trend": "declining"
       },
       "Vacasa": {
-        "current": 109,
-        "wow_prev": 109,
+        "current": 112,
+        "wow_prev": 112,
         "wow_change": 0,
         "wow_pct": 0.0,
         "mom_prev": 108,
-        "mom_change": 1,
-        "mom_pct": 0.9,
+        "mom_change": 4,
+        "mom_pct": 3.7,
         "first_date": "2026-03-18",
         "first": 88,
-        "all_time_change": 21,
-        "all_time_pct": 23.9,
+        "all_time_change": 24,
+        "all_time_pct": 27.3,
         "trend": "growing"
       },
       "Evolve Vacation Rentals": {
-        "current": 73,
+        "current": 74,
         "wow_prev": 73,
-        "wow_change": 0,
-        "wow_pct": 0.0,
+        "wow_change": 1,
+        "wow_pct": 1.4,
         "mom_prev": 71,
-        "mom_change": 2,
-        "mom_pct": 2.8,
+        "mom_change": 3,
+        "mom_pct": 4.2,
         "first_date": "2026-03-19",
         "first": 69,
-        "all_time_change": 4,
-        "all_time_pct": 5.8,
+        "all_time_change": 5,
+        "all_time_pct": 7.2,
         "trend": "growing"
       },
       "Goose Rocks Beach Rentals": {
         "current": 49,
-        "wow_prev": 46,
-        "wow_change": 3,
-        "wow_pct": 6.5,
+        "wow_prev": 48,
+        "wow_change": 1,
+        "wow_pct": 2.1,
         "mom_prev": 46,
         "mom_change": 3,
         "mom_pct": 6.5,
@@ -1749,21 +1770,6 @@
     },
     "growing": [
       {
-        "name": "Anchor Real Estate Rentals",
-        "current": 57,
-        "wow_prev": 57,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 52,
-        "mom_change": 5,
-        "mom_pct": 9.6,
-        "first_date": "2026-03-18",
-        "first": 47,
-        "all_time_change": 10,
-        "all_time_pct": 21.3,
-        "trend": "growing"
-      },
-      {
         "name": "Ocean Dreams Maine",
         "current": 34,
         "wow_prev": 34,
@@ -1776,6 +1782,36 @@
         "first": 20,
         "all_time_change": 14,
         "all_time_pct": 70.0,
+        "trend": "growing"
+      },
+      {
+        "name": "Anchor Real Estate Rentals",
+        "current": 56,
+        "wow_prev": 57,
+        "wow_change": -1,
+        "wow_pct": -1.8,
+        "mom_prev": 52,
+        "mom_change": 4,
+        "mom_pct": 7.7,
+        "first_date": "2026-03-18",
+        "first": 47,
+        "all_time_change": 9,
+        "all_time_pct": 19.1,
+        "trend": "growing"
+      },
+      {
+        "name": "Vacasa",
+        "current": 112,
+        "wow_prev": 112,
+        "wow_change": 0,
+        "wow_pct": 0.0,
+        "mom_prev": 108,
+        "mom_change": 4,
+        "mom_pct": 3.7,
+        "first_date": "2026-03-18",
+        "first": 88,
+        "all_time_change": 24,
+        "all_time_pct": 27.3,
         "trend": "growing"
       },
       {
@@ -1794,11 +1830,26 @@
         "trend": "growing"
       },
       {
+        "name": "Evolve Vacation Rentals",
+        "current": 74,
+        "wow_prev": 73,
+        "wow_change": 1,
+        "wow_pct": 1.4,
+        "mom_prev": 71,
+        "mom_change": 3,
+        "mom_pct": 4.2,
+        "first_date": "2026-03-19",
+        "first": 69,
+        "all_time_change": 5,
+        "all_time_pct": 7.2,
+        "trend": "growing"
+      },
+      {
         "name": "Goose Rocks Beach Rentals",
         "current": 49,
-        "wow_prev": 46,
-        "wow_change": 3,
-        "wow_pct": 6.5,
+        "wow_prev": 48,
+        "wow_change": 1,
+        "wow_pct": 2.1,
         "mom_prev": 46,
         "mom_change": 3,
         "mom_pct": 6.5,
@@ -1839,21 +1890,6 @@
         "trend": "growing"
       },
       {
-        "name": "Evolve Vacation Rentals",
-        "current": 73,
-        "wow_prev": 73,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 71,
-        "mom_change": 2,
-        "mom_pct": 2.8,
-        "first_date": "2026-03-19",
-        "first": 69,
-        "all_time_change": 4,
-        "all_time_pct": 5.8,
-        "trend": "growing"
-      },
-      {
         "name": "TopHost Vacation Rentals",
         "current": 30,
         "wow_prev": 30,
@@ -1866,36 +1902,6 @@
         "first": 28,
         "all_time_change": 2,
         "all_time_pct": 7.1,
-        "trend": "growing"
-      },
-      {
-        "name": "Coastline Vacation Rentals",
-        "current": 54,
-        "wow_prev": 53,
-        "wow_change": 1,
-        "wow_pct": 1.9,
-        "mom_prev": 53,
-        "mom_change": 1,
-        "mom_pct": 1.9,
-        "first_date": "2026-03-18",
-        "first": 49,
-        "all_time_change": 5,
-        "all_time_pct": 10.2,
-        "trend": "growing"
-      },
-      {
-        "name": "Vacasa",
-        "current": 109,
-        "wow_prev": 109,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 108,
-        "mom_change": 1,
-        "mom_pct": 0.9,
-        "first_date": "2026-03-18",
-        "first": 88,
-        "all_time_change": 21,
-        "all_time_pct": 23.9,
         "trend": "growing"
       }
     ],
@@ -1913,21 +1919,6 @@
         "first": 52,
         "all_time_change": -7,
         "all_time_pct": -13.5,
-        "trend": "declining"
-      },
-      {
-        "name": "Maine Seaside Rentals",
-        "current": 68,
-        "wow_prev": 65,
-        "wow_change": 3,
-        "wow_pct": 4.6,
-        "mom_prev": 72,
-        "mom_change": -4,
-        "mom_pct": -5.6,
-        "first_date": "2026-03-18",
-        "first": 77,
-        "all_time_change": -9,
-        "all_time_pct": -11.7,
         "trend": "declining"
       },
       {
@@ -1991,11 +1982,41 @@
         "trend": "declining"
       },
       {
+        "name": "Sand Dollar Real Estate",
+        "current": 69,
+        "wow_prev": 69,
+        "wow_change": 0,
+        "wow_pct": 0.0,
+        "mom_prev": 72,
+        "mom_change": -3,
+        "mom_pct": -4.2,
+        "first_date": "2026-03-18",
+        "first": 72,
+        "all_time_change": -3,
+        "all_time_pct": -4.2,
+        "trend": "declining"
+      },
+      {
+        "name": "Kennebunk Beach Realty",
+        "current": 18,
+        "wow_prev": 20,
+        "wow_change": -2,
+        "wow_pct": -10.0,
+        "mom_prev": 20,
+        "mom_change": -2,
+        "mom_pct": -10.0,
+        "first_date": "2026-03-18",
+        "first": 19,
+        "all_time_change": -1,
+        "all_time_pct": -5.3,
+        "trend": "declining"
+      },
+      {
         "name": "Maine Street Property Management",
         "current": 19,
-        "wow_prev": 18,
-        "wow_change": 1,
-        "wow_pct": 5.6,
+        "wow_prev": 19,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 21,
         "mom_change": -2,
         "mom_pct": -9.5,
@@ -2006,18 +2027,18 @@
         "trend": "declining"
       },
       {
-        "name": "Sand Dollar Real Estate",
-        "current": 70,
-        "wow_prev": 70,
-        "wow_change": 0,
-        "wow_pct": 0.0,
+        "name": "Maine Seaside Rentals",
+        "current": 71,
+        "wow_prev": 66,
+        "wow_change": 5,
+        "wow_pct": 7.6,
         "mom_prev": 72,
-        "mom_change": -2,
-        "mom_pct": -2.8,
+        "mom_change": -1,
+        "mom_pct": -1.4,
         "first_date": "2026-03-18",
-        "first": 72,
-        "all_time_change": -2,
-        "all_time_pct": -2.8,
+        "first": 77,
+        "all_time_change": -6,
+        "all_time_pct": -7.8,
         "trend": "declining"
       },
       {
@@ -2068,18 +2089,18 @@
         "trend": "stable"
       },
       {
-        "name": "Kennebunk Beach Realty",
-        "current": 20,
-        "wow_prev": 20,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 20,
+        "name": "Coastline Vacation Rentals",
+        "current": 53,
+        "wow_prev": 54,
+        "wow_change": -1,
+        "wow_pct": -1.9,
+        "mom_prev": 53,
         "mom_change": 0,
         "mom_pct": 0.0,
         "first_date": "2026-03-18",
-        "first": 19,
-        "all_time_change": 1,
-        "all_time_pct": 5.3,
+        "first": 49,
+        "all_time_change": 4,
+        "all_time_pct": 8.2,
         "trend": "stable"
       },
       {
@@ -2161,14 +2182,14 @@
   },
   "health_scores": {
     "Vacasa": {
-      "score": 68,
+      "score": 69,
       "rating": "stable",
       "size_score": 100,
-      "trend_score": 93.9,
+      "trend_score": 97.3,
       "stability_score": 0,
-      "churn_rate": 226.6,
-      "gross_gained": 134,
-      "gross_lost": 113
+      "churn_rate": 221.4,
+      "gross_gained": 136,
+      "gross_lost": 112
     },
     "Garnsey Brothers": {
       "score": 55,
@@ -2191,44 +2212,44 @@
       "gross_lost": 9
     },
     "Evolve Vacation Rentals": {
-      "score": 58,
+      "score": 59,
       "rating": "stable",
       "size_score": 93,
-      "trend_score": 75.8,
+      "trend_score": 77.2,
       "stability_score": 0,
-      "churn_rate": 43.8,
-      "gross_gained": 18,
+      "churn_rate": 44.6,
+      "gross_gained": 19,
       "gross_lost": 14
     },
-    "Sand Dollar Real Estate": {
-      "score": 43,
-      "rating": "watch",
-      "size_score": 92,
-      "trend_score": 27.2,
-      "stability_score": 14.5,
-      "churn_rate": 17.1,
-      "gross_gained": 5,
-      "gross_lost": 7
-    },
     "Maine Seaside Rentals": {
-      "score": 35,
+      "score": 37,
+      "rating": "watch",
+      "size_score": 93,
+      "trend_score": 22.2,
+      "stability_score": 0,
+      "churn_rate": 28.2,
+      "gross_gained": 7,
+      "gross_lost": 13
+    },
+    "Sand Dollar Real Estate": {
+      "score": 40,
       "rating": "watch",
       "size_score": 92,
-      "trend_score": 18.3,
-      "stability_score": 0,
-      "churn_rate": 30.9,
-      "gross_gained": 6,
-      "gross_lost": 15
+      "trend_score": 25.8,
+      "stability_score": 6.0,
+      "churn_rate": 18.8,
+      "gross_gained": 5,
+      "gross_lost": 8
     },
     "Anchor Real Estate Rentals": {
-      "score": 63,
+      "score": 62,
       "rating": "stable",
-      "size_score": 88,
-      "trend_score": 91.3,
+      "size_score": 87,
+      "trend_score": 89.1,
       "stability_score": 0,
-      "churn_rate": 49.1,
+      "churn_rate": 51.8,
       "gross_gained": 19,
-      "gross_lost": 9
+      "gross_lost": 10
     },
     "Bayley Vacation Rentals": {
       "score": 78,
@@ -2240,16 +2261,6 @@
       "gross_gained": 3,
       "gross_lost": 0
     },
-    "Coastline Vacation Rentals": {
-      "score": 58,
-      "rating": "stable",
-      "size_score": 87,
-      "trend_score": 80.2,
-      "stability_score": 0,
-      "churn_rate": 35.2,
-      "gross_gained": 12,
-      "gross_lost": 7
-    },
     "Salt & Shine Vacation Rentals": {
       "score": 34,
       "rating": "watch",
@@ -2259,6 +2270,16 @@
       "churn_rate": 24.1,
       "gross_gained": 3,
       "gross_lost": 10
+    },
+    "Coastline Vacation Rentals": {
+      "score": 46,
+      "rating": "watch",
+      "size_score": 86,
+      "trend_score": 50,
+      "stability_score": 0,
+      "churn_rate": 37.7,
+      "gross_gained": 12,
+      "gross_lost": 8
     },
     "Grand Welcome (Our Company)": {
       "score": 94,
@@ -2410,16 +2431,6 @@
       "gross_gained": 1,
       "gross_lost": 5
     },
-    "Kennebunk Beach Realty": {
-      "score": 40,
-      "rating": "watch",
-      "size_score": 65,
-      "trend_score": 50,
-      "stability_score": 0,
-      "churn_rate": 35.0,
-      "gross_gained": 4,
-      "gross_lost": 3
-    },
     "Maine Street Property Management": {
       "score": 26,
       "rating": "weak",
@@ -2429,6 +2440,16 @@
       "churn_rate": 47.4,
       "gross_gained": 3,
       "gross_lost": 6
+    },
+    "Kennebunk Beach Realty": {
+      "score": 29,
+      "rating": "weak",
+      "size_score": 63,
+      "trend_score": 24.7,
+      "stability_score": 0,
+      "churn_rate": 50.0,
+      "gross_gained": 4,
+      "gross_lost": 5
     }
   },
   "towns": [
@@ -2557,65 +2578,65 @@
     },
     {
       "town": "Kennebunkport",
-      "total": 174,
+      "total": 171,
       "competitor_count": 11,
       "top_competitor": "Sand Dollar Real Estate",
-      "top_competitor_count": 68,
+      "top_competitor_count": 67,
       "competitors": [
         {
           "name": "Sand Dollar Real Estate",
-          "count": 68,
-          "share": 39.1
+          "count": 67,
+          "share": 39.2
         },
         {
           "name": "Goose Rocks Beach Rentals",
           "count": 28,
-          "share": 16.1
+          "share": 16.4
         },
         {
           "name": "KPort Concierge",
           "count": 15,
-          "share": 8.6
+          "share": 8.8
         },
         {
           "name": "KPT Luxury Properties",
           "count": 13,
-          "share": 7.5
+          "share": 7.6
         },
         {
           "name": "Vacasa",
           "count": 13,
-          "share": 7.5
-        },
-        {
-          "name": "Coastline Vacation Rentals",
-          "count": 11,
-          "share": 6.3
+          "share": 7.6
         },
         {
           "name": "Seagrass Property Rentals",
           "count": 11,
-          "share": 6.3
+          "share": 6.4
+        },
+        {
+          "name": "Coastline Vacation Rentals",
+          "count": 10,
+          "share": 5.8
         },
         {
           "name": "Grand Welcome (Our Company)",
           "count": 6,
-          "share": 3.4
+          "share": 3.5
         },
         {
           "name": "Evolve Vacation Rentals",
           "count": 3,
-          "share": 1.7
-        },
-        {
-          "name": "Kennebunk Beach Realty",
-          "count": 3,
-          "share": 1.7
+          "share": 1.8
         },
         {
           "name": "TopHost Vacation Rentals",
           "count": 3,
-          "share": 1.7
+          "share": 1.8
+        },
+        {
+          "name": "Kennebunk Beach Realty",
+          "count": 2,
+          "share": 1.2
         }
       ]
     },
@@ -2633,8 +2654,8 @@
         },
         {
           "name": "Anchor Real Estate Rentals",
-          "count": 30,
-          "share": 18.6
+          "count": 29,
+          "share": 18.0
         },
         {
           "name": "Coastal Getaways",
@@ -2658,8 +2679,8 @@
         },
         {
           "name": "Evolve Vacation Rentals",
-          "count": 7,
-          "share": 4.3
+          "count": 8,
+          "share": 5.0
         },
         {
           "name": "Jean Knapp Rentals",
@@ -2680,7 +2701,7 @@
     },
     {
       "town": "Kennebunk",
-      "total": 136,
+      "total": 135,
       "competitor_count": 15,
       "top_competitor": "Coastline Vacation Rentals",
       "top_competitor_count": 26,
@@ -2688,32 +2709,32 @@
         {
           "name": "Coastline Vacation Rentals",
           "count": 26,
-          "share": 19.1
+          "share": 19.3
         },
         {
           "name": "Goose Rocks Beach Rentals",
           "count": 21,
-          "share": 15.4
+          "share": 15.6
         },
         {
           "name": "Seagrass Property Rentals",
           "count": 18,
-          "share": 13.2
-        },
-        {
-          "name": "Kennebunk Beach Realty",
-          "count": 17,
-          "share": 12.5
+          "share": 13.3
         },
         {
           "name": "KPT Luxury Properties",
           "count": 16,
-          "share": 11.8
+          "share": 11.9
+        },
+        {
+          "name": "Kennebunk Beach Realty",
+          "count": 16,
+          "share": 11.9
         },
         {
           "name": "KPort Concierge",
           "count": 14,
-          "share": 10.3
+          "share": 10.4
         },
         {
           "name": "Evolve Vacation Rentals",
@@ -2728,7 +2749,7 @@
         {
           "name": "Grand Welcome (Our Company)",
           "count": 4,
-          "share": 2.9
+          "share": 3.0
         },
         {
           "name": "Coastal Getaways",
@@ -2838,7 +2859,7 @@
     },
     {
       "town": "Saco",
-      "total": 74,
+      "total": 75,
       "competitor_count": 7,
       "top_competitor": "Tamarack Rentals",
       "top_competitor_count": 27,
@@ -2846,32 +2867,32 @@
         {
           "name": "Tamarack Rentals",
           "count": 27,
-          "share": 36.5
+          "share": 36.0
         },
         {
           "name": "Saco Bay Rentals",
           "count": 25,
-          "share": 33.8
+          "share": 33.3
         },
         {
           "name": "Vacasa",
-          "count": 10,
-          "share": 13.5
+          "count": 11,
+          "share": 14.7
         },
         {
           "name": "Grand Welcome (Our Company)",
           "count": 4,
-          "share": 5.4
+          "share": 5.3
         },
         {
           "name": "Bayley Vacation Rentals",
           "count": 3,
-          "share": 4.1
+          "share": 4.0
         },
         {
           "name": "TopHost Vacation Rentals",
           "count": 3,
-          "share": 4.1
+          "share": 4.0
         },
         {
           "name": "Evolve Vacation Rentals",
@@ -2882,25 +2903,25 @@
     },
     {
       "town": "Biddeford",
-      "total": 73,
+      "total": 74,
       "competitor_count": 7,
       "top_competitor": "Maine Seaside Rentals",
-      "top_competitor_count": 47,
+      "top_competitor_count": 48,
       "competitors": [
         {
           "name": "Maine Seaside Rentals",
-          "count": 47,
-          "share": 64.4
+          "count": 48,
+          "share": 64.9
         },
         {
           "name": "KPort Concierge",
           "count": 13,
-          "share": 17.8
+          "share": 17.6
         },
         {
           "name": "Vacasa",
           "count": 6,
-          "share": 8.2
+          "share": 8.1
         },
         {
           "name": "Coastline Vacation Rentals",
@@ -2979,25 +3000,25 @@
     },
     {
       "town": "Kittery",
-      "total": 10,
+      "total": 12,
       "competitor_count": 3,
       "top_competitor": "Vacasa",
-      "top_competitor_count": 7,
+      "top_competitor_count": 9,
       "competitors": [
         {
           "name": "Vacasa",
-          "count": 7,
-          "share": 70.0
+          "count": 9,
+          "share": 75.0
         },
         {
           "name": "Anchor Real Estate Rentals",
           "count": 2,
-          "share": 20.0
+          "share": 16.7
         },
         {
           "name": "Grand Welcome (Our Company)",
           "count": 1,
-          "share": 10.0
+          "share": 8.3
         }
       ]
     },
@@ -7124,6 +7145,312 @@
   },
   "listing_changes": {
     "dates": {
+      "2026-12-01": {
+        "gained": [
+          {
+            "id": 1134,
+            "property_name": "Steps to Long Sands Beach: York Studio!",
+            "url": "https://evolve.com/vacation-rentals/us/me/york/606532",
+            "address": "171 Long Beach Avenue",
+            "city": "York",
+            "competitor": "Evolve Vacation Rentals",
+            "platform": "evolve",
+            "bedrooms": null,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-01",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1130,
+            "property_name": "Pine & Tide Cottage - Goose Rocks",
+            "url": "https://www.maineseasiderentals.com/rental-listings/21/default/pine-&-tide-cottage/",
+            "address": null,
+            "city": null,
+            "competitor": "Maine Seaside Rentals",
+            "platform": "maineseaside_custom",
+            "bedrooms": null,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-01",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1131,
+            "property_name": "Flip Flops &amp; Sand Beach house",
+            "url": "https://www.vacasa.com/unit/129519",
+            "address": "359 Mile Road",
+            "city": "Wells",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-01",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1132,
+            "property_name": "Walk to Pier &amp; Ocean: Apt in Old Orchard Beach!",
+            "url": "https://www.vacasa.com/unit/1031746",
+            "address": "11 Cottage Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-01",
+            "superseded_by_id": 1128,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
+          },
+          {
+            "id": 1133,
+            "property_name": "Luxury Rye Beach Escape",
+            "url": "https://www.vacasa.com/unit/1027389",
+            "address": null,
+            "city": "Kittery",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 5,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-01",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          }
+        ],
+        "lost": [
+          {
+            "id": 1124,
+            "property_name": "A Shore Thing - Oceanfront Home",
+            "url": "https://anchorrealestaterentals.com/en/a-shore-thing---oceanfront-home",
+            "address": "83 Nubble Rd",
+            "city": "York",
+            "competitor": "Anchor Real Estate Rentals",
+            "platform": "lodgify",
+            "bedrooms": 4,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1121,
+            "property_name": "Charming 5 BR Home in Dock Square on nearly 2 Acres of Privacy",
+            "url": "https://www.coastlinevacationrentals.com/charming-5-br-home-in-dock-square-on-nearly-2-acres-of-privacy-orp5b6fbc6x",
+            "address": "9 High Street",
+            "city": "Kennebunkport",
+            "competitor": "Coastline Vacation Rentals",
+            "platform": "ownerrez",
+            "bedrooms": 5,
+            "date_first_seen": "2026-03-21",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1115,
+            "property_name": "Beach Haven",
+            "url": "https://kennebunkbeachrealty.guestybookings.com/en/properties/6940b7f2bf991a0014ed39bc",
+            "address": "249 Beach Avenue",
+            "city": "Kennebunk",
+            "competitor": "Kennebunk Beach Realty",
+            "platform": "guesty",
+            "bedrooms": 8,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1116,
+            "property_name": "Coastal Soul",
+            "url": "https://kennebunkbeachrealty.guestybookings.com/en/properties/6941f0f6f904d30014c63575",
+            "address": "3 Towne Street",
+            "city": "Kennebunkport",
+            "competitor": "Kennebunk Beach Realty",
+            "platform": "guesty",
+            "bedrooms": 5,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1117,
+            "property_name": "Pet Friendly - 2 Streets Down From Gooch's Beach",
+            "url": "https://kennebunkbeachrealty.guestybookings.com/en/properties/6997a9619ab4650018f9ae0c",
+            "address": "16 Marsh View Avenue",
+            "city": "Kennebunk",
+            "competitor": "Kennebunk Beach Realty",
+            "platform": "guesty",
+            "bedrooms": 3,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1118,
+            "property_name": "10 Dorrance ",
+            "url": "https://www.sanddollarrealestate.com/vacation-rentals/rental/10dorrance/",
+            "address": "10 Dorrance Road",
+            "city": "Kennebunkport",
+            "competitor": "Sand Dollar Real Estate",
+            "platform": "jeanknapp_custom",
+            "bedrooms": 7,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1119,
+            "property_name": "At Ease On Long Sands",
+            "url": "https://www.vacasa.com/unit/9579",
+            "address": "51 Long Beach Avenue",
+            "city": "York",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 4,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1120,
+            "property_name": "Sandy Toes",
+            "url": "https://www.vacasa.com/unit/129772",
+            "address": "62 West Grand Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 2,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1122,
+            "property_name": "Sunrise Deck",
+            "url": "https://www.vacasa.com/unit/1027268",
+            "address": "100 West Grand Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-06-07",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1123,
+            "property_name": "Long Sands Beach Escape",
+            "url": "https://www.vacasa.com/unit/1027328",
+            "address": "19 Weston Avenue Loop",
+            "city": "York",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-06-07",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1125,
+            "property_name": "Wellington Manor 231",
+            "url": "https://www.vacasa.com/unit/21856",
+            "address": "1762 Post Road",
+            "city": "Wells",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1126,
+            "property_name": "Old Ocean Beach Apt by Pier + Palace Playland",
+            "url": "https://www.vacasa.com/unit/1031435",
+            "address": "106 East Grand Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 2,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1127,
+            "property_name": "&#x27;Beachfront 12&#x27; Condo on Old Orchard Beach",
+            "url": "https://www.vacasa.com/unit/1031436",
+            "address": "1 Roussin Street",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1128,
+            "property_name": "1/2 Mi to Pier: WFH-Friendly Apt in Maine!",
+            "url": "https://www.vacasa.com/unit/1031437",
+            "address": "11 Cottage Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": 1132,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
+          },
+          {
+            "id": 1129,
+            "property_name": "At Ease On Long Sands",
+            "url": "https://www.vacasa.com/unit/1027310",
+            "address": "51 Long Beach Avenue",
+            "city": "York",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 4,
+            "date_first_seen": "2026-11-15",
+            "date_last_seen": "2026-11-22",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          }
+        ]
+      },
       "2026-11-22": {
         "gained": [
           {
@@ -7199,9 +7526,9 @@
             "bedrooms": 5,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1095,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1100,
@@ -7229,9 +7556,9 @@
             "bedrooms": 4,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1096,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1097,
@@ -7244,9 +7571,9 @@
             "bedrooms": 5,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1097,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1098,
@@ -7274,9 +7601,9 @@
             "bedrooms": 4,
             "date_first_seen": "2026-04-12",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1099,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1101,
@@ -7304,9 +7631,9 @@
             "bedrooms": 5,
             "date_first_seen": "2026-06-07",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1102,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1103,
@@ -7334,9 +7661,9 @@
             "bedrooms": 2,
             "date_first_seen": "2026-11-08",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1104,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1105,
@@ -7349,9 +7676,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1105,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1106,
@@ -7364,9 +7691,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1106,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1107,
@@ -7424,9 +7751,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-11-15",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1110,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           }
         ]
       },
@@ -7730,9 +8057,9 @@
             "bedrooms": 6,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-11-08",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1056,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 1057,
@@ -15124,9 +15451,9 @@
             "bedrooms": 4,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-05-31",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 626,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 627,
@@ -16814,9 +17141,9 @@
             "bedrooms": 4,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-04-26",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 453,
+            "flagged_at": "2026-12-01T17:33:15Z",
+            "is_rename": true
           },
           {
             "id": 456,
@@ -18689,142 +19016,84 @@
       }
     },
     "by_competitor": {
-      "Goose Rocks Beach Rentals": {
-        "2026-11-22": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-11-15": {
-          "gained": 2,
-          "lost": 0
-        },
-        "2026-07-05": {
-          "gained": 0,
-          "lost": 1
-        }
-      },
-      "KMA Property Group": {
-        "2026-11-22": {
+      "Evolve Vacation Rentals": {
+        "2026-12-01": {
           "gained": 1,
           "lost": 0
         },
         "2026-11-08": {
-          "gained": 0,
+          "gained": 2,
           "lost": 1
-        },
-        "2026-10-13": {
-          "gained": 1,
-          "lost": 0
         },
         "2026-10-04": {
           "gained": 1,
           "lost": 0
         },
         "2026-09-27": {
-          "gained": 4,
-          "lost": 1
-        },
-        "2026-09-20": {
           "gained": 1,
           "lost": 0
         },
-        "2026-06-21": {
-          "gained": 1,
+        "2026-09-06": {
+          "gained": 2,
           "lost": 0
         },
-        "2026-05-24": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-04-12": {
-          "gained": 1,
-          "lost": 0
-        }
-      },
-      "Sand Dollar Real Estate": {
-        "2026-11-22": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-11-15": {
+        "2026-08-23": {
           "gained": 0,
           "lost": 1
         },
-        "2026-11-08": {
-          "gained": 0,
-          "lost": 2
-        },
-        "2026-10-18": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-10-13": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-09-27": {
+        "2026-08-16": {
           "gained": 1,
           "lost": 1
-        },
-        "2026-08-09": {
-          "gained": 1,
-          "lost": 0
         },
         "2026-08-02": {
           "gained": 1,
-          "lost": 1
+          "lost": 0
         },
         "2026-07-19": {
           "gained": 1,
           "lost": 0
-        }
-      },
-      "Vacasa": {
-        "2026-11-22": {
-          "gained": 1,
-          "lost": 14
         },
-        "2026-11-15": {
-          "gained": 9,
-          "lost": 3
-        },
-        "2026-11-08": {
-          "gained": 34,
-          "lost": 55
+        "2026-06-21": {
+          "gained": 2,
+          "lost": 0
         },
         "2026-06-07": {
-          "gained": 79,
-          "lost": 33
-        },
-        "2026-05-31": {
-          "gained": 5,
+          "gained": 1,
           "lost": 1
         },
-        "2026-05-24": {
+        "2026-05-31": {
           "gained": 0,
+          "lost": 3
+        },
+        "2026-05-24": {
+          "gained": 4,
+          "lost": 0
+        },
+        "2026-05-15": {
+          "gained": 1,
           "lost": 1
         },
         "2026-05-04": {
-          "gained": 2,
+          "gained": 0,
           "lost": 1
         },
         "2026-04-26": {
-          "gained": 1,
+          "gained": 0,
           "lost": 1
         },
         "2026-04-12": {
-          "gained": 3,
+          "gained": 1,
           "lost": 4
         }
       },
       "Maine Seaside Rentals": {
-        "2026-11-22": {
-          "gained": 0,
-          "lost": 1
+        "2026-12-01": {
+          "gained": 1,
+          "lost": 0
         },
         "2026-11-15": {
           "gained": 1,
-          "lost": 1
+          "lost": 0
         },
         "2026-11-08": {
           "gained": 2,
@@ -18851,49 +19120,53 @@
           "lost": 0
         }
       },
-      "Ocean Park Realty": {
+      "Vacasa": {
+        "2026-12-01": {
+          "gained": 2,
+          "lost": 8
+        },
         "2026-11-22": {
-          "gained": 0,
-          "lost": 1
+          "gained": 1,
+          "lost": 6
         },
         "2026-11-15": {
-          "gained": 3,
-          "lost": 1
-        },
-        "2026-10-18": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-10-13": {
-          "gained": 1,
-          "lost": 2
-        },
-        "2026-09-27": {
-          "gained": 6,
-          "lost": 0
-        },
-        "2026-08-16": {
-          "gained": 0,
+          "gained": 9,
           "lost": 3
         },
-        "2026-08-09": {
+        "2026-11-08": {
+          "gained": 34,
+          "lost": 55
+        },
+        "2026-06-07": {
+          "gained": 79,
+          "lost": 32
+        },
+        "2026-05-31": {
+          "gained": 5,
+          "lost": 1
+        },
+        "2026-05-24": {
           "gained": 0,
           "lost": 1
         },
-        "2026-06-28": {
-          "gained": 1,
-          "lost": 0
+        "2026-05-04": {
+          "gained": 2,
+          "lost": 1
         },
-        "2026-05-31": {
+        "2026-04-26": {
           "gained": 1,
-          "lost": 0
+          "lost": 1
         },
-        "2026-04-27": {
-          "gained": 1,
-          "lost": 0
+        "2026-04-12": {
+          "gained": 3,
+          "lost": 4
         }
       },
       "Anchor Real Estate Rentals": {
+        "2026-12-01": {
+          "gained": 0,
+          "lost": 1
+        },
         "2026-11-08": {
           "gained": 5,
           "lost": 0
@@ -18960,6 +19233,10 @@
         }
       },
       "Coastline Vacation Rentals": {
+        "2026-12-01": {
+          "gained": 0,
+          "lost": 1
+        },
         "2026-11-08": {
           "gained": 1,
           "lost": 1
@@ -19005,70 +19282,158 @@
           "lost": 0
         }
       },
-      "Evolve Vacation Rentals": {
-        "2026-11-08": {
+      "Kennebunk Beach Realty": {
+        "2026-12-01": {
+          "gained": 0,
+          "lost": 3
+        },
+        "2026-04-27": {
           "gained": 2,
+          "lost": 2
+        },
+        "2026-04-26": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-04-12": {
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "Sand Dollar Real Estate": {
+        "2026-12-01": {
+          "gained": 0,
           "lost": 1
+        },
+        "2026-11-22": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-11-15": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-11-08": {
+          "gained": 0,
+          "lost": 2
+        },
+        "2026-10-18": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-10-13": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-09-27": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-08-09": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-08-02": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-07-19": {
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "Goose Rocks Beach Rentals": {
+        "2026-11-22": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-11-15": {
+          "gained": 2,
+          "lost": 0
+        },
+        "2026-07-05": {
+          "gained": 0,
+          "lost": 1
+        }
+      },
+      "KMA Property Group": {
+        "2026-11-22": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-11-08": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-10-13": {
+          "gained": 1,
+          "lost": 0
         },
         "2026-10-04": {
           "gained": 1,
           "lost": 0
         },
         "2026-09-27": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-09-06": {
-          "gained": 2,
-          "lost": 0
-        },
-        "2026-08-23": {
-          "gained": 0,
+          "gained": 4,
           "lost": 1
         },
-        "2026-08-16": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-08-02": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-07-19": {
+        "2026-09-20": {
           "gained": 1,
           "lost": 0
         },
         "2026-06-21": {
-          "gained": 2,
-          "lost": 0
-        },
-        "2026-06-07": {
           "gained": 1,
-          "lost": 1
-        },
-        "2026-05-31": {
-          "gained": 0,
-          "lost": 3
+          "lost": 0
         },
         "2026-05-24": {
-          "gained": 4,
-          "lost": 0
-        },
-        "2026-05-15": {
           "gained": 1,
-          "lost": 1
-        },
-        "2026-05-04": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-04-26": {
-          "gained": 0,
-          "lost": 1
+          "lost": 0
         },
         "2026-04-12": {
           "gained": 1,
-          "lost": 4
+          "lost": 0
+        }
+      },
+      "Ocean Park Realty": {
+        "2026-11-22": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-11-15": {
+          "gained": 3,
+          "lost": 1
+        },
+        "2026-10-18": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-10-13": {
+          "gained": 1,
+          "lost": 2
+        },
+        "2026-09-27": {
+          "gained": 6,
+          "lost": 0
+        },
+        "2026-08-16": {
+          "gained": 0,
+          "lost": 3
+        },
+        "2026-08-09": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-06-28": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-05-31": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-04-27": {
+          "gained": 1,
+          "lost": 0
         }
       },
       "KPort Concierge": {
@@ -19428,23 +19793,37 @@
           "gained": 1,
           "lost": 0
         }
-      },
-      "Kennebunk Beach Realty": {
-        "2026-04-27": {
-          "gained": 2,
-          "lost": 3
-        },
-        "2026-04-26": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-04-12": {
-          "gained": 1,
-          "lost": 0
-        }
       }
     },
     "by_competitor_summary": {
+      "Evolve Vacation Rentals": {
+        "gained": 19,
+        "lost": 14
+      },
+      "Maine Seaside Rentals": {
+        "gained": 7,
+        "lost": 13
+      },
+      "Vacasa": {
+        "gained": 136,
+        "lost": 112
+      },
+      "Anchor Real Estate Rentals": {
+        "gained": 19,
+        "lost": 10
+      },
+      "Coastline Vacation Rentals": {
+        "gained": 12,
+        "lost": 8
+      },
+      "Kennebunk Beach Realty": {
+        "gained": 4,
+        "lost": 5
+      },
+      "Sand Dollar Real Estate": {
+        "gained": 5,
+        "lost": 8
+      },
       "Goose Rocks Beach Rentals": {
         "gained": 3,
         "lost": 1
@@ -19453,33 +19832,9 @@
         "gained": 11,
         "lost": 2
       },
-      "Sand Dollar Real Estate": {
-        "gained": 5,
-        "lost": 7
-      },
-      "Vacasa": {
-        "gained": 134,
-        "lost": 113
-      },
-      "Maine Seaside Rentals": {
-        "gained": 6,
-        "lost": 15
-      },
       "Ocean Park Realty": {
         "gained": 13,
         "lost": 9
-      },
-      "Anchor Real Estate Rentals": {
-        "gained": 19,
-        "lost": 9
-      },
-      "Coastline Vacation Rentals": {
-        "gained": 12,
-        "lost": 7
-      },
-      "Evolve Vacation Rentals": {
-        "gained": 18,
-        "lost": 14
       },
       "KPort Concierge": {
         "gained": 8,
@@ -19532,14 +19887,10 @@
       "Saco Bay Rentals": {
         "gained": 3,
         "lost": 4
-      },
-      "Kennebunk Beach Realty": {
-        "gained": 4,
-        "lost": 3
       }
     },
-    "total_gained": 288,
-    "total_lost": 254,
-    "total_renamed_hidden": 216
+    "total_gained": 292,
+    "total_lost": 256,
+    "total_renamed_hidden": 230
   }
 }
