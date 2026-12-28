@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-20",
-  "total_properties": 1295,
+  "generated": "2026-12-27",
+  "total_properties": 1296,
   "total_competitors": 27,
   "current": [
     {
       "competitor": "Vacasa",
       "platform": "vacasa",
-      "count": 108,
-      "with_address": 107,
-      "with_bedrooms": 108,
-      "total_bedrooms": 332,
-      "estimated_total_bedrooms": 332,
-      "avg_bedrooms": 3.1,
+      "count": 113,
+      "with_address": 112,
+      "with_bedrooms": 113,
+      "total_bedrooms": 343,
+      "estimated_total_bedrooms": 343,
+      "avg_bedrooms": 3.0,
       "cities": [
         "Arundel",
         "Biddeford",
@@ -43,27 +43,13 @@
       "is_us": false
     },
     {
-      "competitor": "Ocean Park Realty",
-      "platform": "oceanpark_custom",
-      "count": 76,
-      "with_address": 57,
-      "with_bedrooms": 56,
-      "total_bedrooms": 176,
-      "estimated_total_bedrooms": 239,
-      "avg_bedrooms": 3.1,
-      "cities": [
-        "Old Orchard Beach"
-      ],
-      "is_us": false
-    },
-    {
       "competitor": "Evolve Vacation Rentals",
       "platform": "evolve",
-      "count": 75,
-      "with_address": 75,
-      "with_bedrooms": 54,
-      "total_bedrooms": 157,
-      "estimated_total_bedrooms": 218,
+      "count": 76,
+      "with_address": 76,
+      "with_bedrooms": 55,
+      "total_bedrooms": 159,
+      "estimated_total_bedrooms": 220,
       "avg_bedrooms": 2.9,
       "cities": [
         "Arundel",
@@ -78,6 +64,20 @@
         "Waterboro",
         "Wells",
         "York"
+      ],
+      "is_us": false
+    },
+    {
+      "competitor": "Ocean Park Realty",
+      "platform": "oceanpark_custom",
+      "count": 74,
+      "with_address": 54,
+      "with_bedrooms": 54,
+      "total_bedrooms": 170,
+      "estimated_total_bedrooms": 233,
+      "avg_bedrooms": 3.1,
+      "cities": [
+        "Old Orchard Beach"
       ],
       "is_us": false
     },
@@ -100,11 +100,11 @@
     {
       "competitor": "Sand Dollar Real Estate",
       "platform": "jeanknapp_custom",
-      "count": 67,
-      "with_address": 67,
-      "with_bedrooms": 67,
-      "total_bedrooms": 187,
-      "estimated_total_bedrooms": 187,
+      "count": 64,
+      "with_address": 64,
+      "with_bedrooms": 64,
+      "total_bedrooms": 182,
+      "estimated_total_bedrooms": 182,
       "avg_bedrooms": 2.8,
       "cities": [
         "Biddeford",
@@ -115,11 +115,11 @@
     {
       "competitor": "Anchor Real Estate Rentals",
       "platform": "lodgify",
-      "count": 58,
-      "with_address": 57,
-      "with_bedrooms": 57,
-      "total_bedrooms": 218,
-      "estimated_total_bedrooms": 222,
+      "count": 57,
+      "with_address": 56,
+      "with_bedrooms": 56,
+      "total_bedrooms": 213,
+      "estimated_total_bedrooms": 217,
       "avg_bedrooms": 3.8,
       "cities": [
         "Kittery",
@@ -149,11 +149,11 @@
     {
       "competitor": "Coastline Vacation Rentals",
       "platform": "ownerrez",
-      "count": 55,
-      "with_address": 55,
-      "with_bedrooms": 55,
-      "total_bedrooms": 187,
-      "estimated_total_bedrooms": 187,
+      "count": 54,
+      "with_address": 54,
+      "with_bedrooms": 54,
+      "total_bedrooms": 182,
+      "estimated_total_bedrooms": 182,
       "avg_bedrooms": 3.4,
       "cities": [
         "Biddeford",
@@ -186,19 +186,16 @@
       "platform": "grand_welcome",
       "count": 51,
       "with_address": 0,
-      "with_bedrooms": 50,
-      "total_bedrooms": 174,
-      "estimated_total_bedrooms": 174,
-      "avg_bedrooms": 3.4,
+      "with_bedrooms": 24,
+      "total_bedrooms": 212,
+      "estimated_total_bedrooms": 212,
+      "avg_bedrooms": 4.2,
       "cities": [
-        "Arundel",
         "Kennebunk",
         "Kennebunkport",
-        "Kittery",
         "Ogunquit",
         "Old Orchard Beach",
         "Saco",
-        "Scarborough",
         "Wells",
         "York"
       ],
@@ -266,11 +263,11 @@
     {
       "competitor": "KPort Concierge",
       "platform": "lodgify",
-      "count": 45,
-      "with_address": 45,
-      "with_bedrooms": 45,
-      "total_bedrooms": 177,
-      "estimated_total_bedrooms": 177,
+      "count": 46,
+      "with_address": 46,
+      "with_bedrooms": 46,
+      "total_bedrooms": 181,
+      "estimated_total_bedrooms": 181,
       "avg_bedrooms": 3.9,
       "cities": [
         "Biddeford",
@@ -362,12 +359,12 @@
     {
       "competitor": "TopHost Vacation Rentals",
       "platform": "hospitable",
-      "count": 30,
-      "with_address": 30,
-      "with_bedrooms": 30,
-      "total_bedrooms": 119,
-      "estimated_total_bedrooms": 119,
-      "avg_bedrooms": 4.0,
+      "count": 31,
+      "with_address": 31,
+      "with_bedrooms": 31,
+      "total_bedrooms": 121,
+      "estimated_total_bedrooms": 121,
+      "avg_bedrooms": 3.9,
       "cities": [
         "Biddeford",
         "Cumberland",
@@ -1444,29 +1441,51 @@
       "TopHost Vacation Rentals": 30,
       "Vacasa": 108,
       "Grand Welcome (Our Company)": 51
+    },
+    "2026-12-27": {
+      "Anchor Real Estate Rentals": 57,
+      "Coastal Getaways": 33,
+      "Coastline Vacation Rentals": 54,
+      "Evolve Vacation Rentals": 76,
+      "Garnsey Brothers": 87,
+      "Goose Rocks Beach Rentals": 47,
+      "Jean Knapp Rentals": 48,
+      "KMA Property Group": 49,
+      "KPort Concierge": 46,
+      "Kennebunk Beach Realty": 22,
+      "Maine Seaside Rentals": 72,
+      "Maine Street Property Management": 18,
+      "Ocean Dreams Maine": 34,
+      "Ocean Park Realty": 74,
+      "Ogunquit Rental Properties": 34,
+      "Sand Dollar Real Estate": 64,
+      "Seashore Property Management": 21,
+      "TopHost Vacation Rentals": 31,
+      "Vacasa": 113,
+      "Grand Welcome (Our Company)": 51
     }
   },
   "trends": {
-    "latest_date": "2026-12-20",
+    "latest_date": "2026-12-27",
     "comparison_dates": {
-      "week_ago": "2026-12-06",
-      "month_ago": "2026-11-15",
+      "week_ago": "2026-12-13",
+      "month_ago": "2026-11-22",
       "first": "2026-03-18"
     },
     "entities": {
       "Anchor Real Estate Rentals": {
-        "current": 58,
-        "wow_prev": 57,
-        "wow_change": 1,
-        "wow_pct": 1.8,
+        "current": 57,
+        "wow_prev": 58,
+        "wow_change": -1,
+        "wow_pct": -1.7,
         "mom_prev": 57,
-        "mom_change": 1,
-        "mom_pct": 1.8,
+        "mom_change": 0,
+        "mom_pct": 0.0,
         "first_date": "2026-03-18",
         "first": 47,
-        "all_time_change": 11,
-        "all_time_pct": 23.4,
-        "trend": "growing"
+        "all_time_change": 10,
+        "all_time_pct": 21.3,
+        "trend": "stable"
       },
       "Bayley Vacation Rentals": {
         "current": 56,
@@ -1497,18 +1516,18 @@
         "trend": "growing"
       },
       "Coastline Vacation Rentals": {
-        "current": 55,
+        "current": 54,
         "wow_prev": 54,
-        "wow_change": 1,
-        "wow_pct": 1.9,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 54,
-        "mom_change": 1,
-        "mom_pct": 1.9,
+        "mom_change": 0,
+        "mom_pct": 0.0,
         "first_date": "2026-03-18",
         "first": 49,
-        "all_time_change": 6,
-        "all_time_pct": 12.2,
-        "trend": "growing"
+        "all_time_change": 5,
+        "all_time_pct": 10.2,
+        "trend": "stable"
       },
       "Garnsey Brothers": {
         "current": 87,
@@ -1539,24 +1558,24 @@
         "trend": "growing"
       },
       "KPort Concierge": {
-        "current": 45,
+        "current": 46,
         "wow_prev": 45,
-        "wow_change": 0,
-        "wow_pct": 0.0,
+        "wow_change": 1,
+        "wow_pct": 2.2,
         "mom_prev": 45,
-        "mom_change": 0,
-        "mom_pct": 0.0,
+        "mom_change": 1,
+        "mom_pct": 2.2,
         "first_date": "2026-03-18",
         "first": 54,
-        "all_time_change": -9,
-        "all_time_pct": -16.7,
-        "trend": "stable"
+        "all_time_change": -8,
+        "all_time_pct": -14.8,
+        "trend": "growing"
       },
       "Kennebunk Beach Realty": {
         "current": 22,
-        "wow_prev": 17,
-        "wow_change": 5,
-        "wow_pct": 29.4,
+        "wow_prev": 22,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 20,
         "mom_change": 2,
         "mom_pct": 10.0,
@@ -1571,9 +1590,9 @@
         "wow_prev": 72,
         "wow_change": 0,
         "wow_pct": 0.0,
-        "mom_prev": 66,
-        "mom_change": 6,
-        "mom_pct": 9.1,
+        "mom_prev": 68,
+        "mom_change": 4,
+        "mom_pct": 5.9,
         "first_date": "2026-03-18",
         "first": 77,
         "all_time_change": -5,
@@ -1582,9 +1601,9 @@
       },
       "Maine Street Property Management": {
         "current": 18,
-        "wow_prev": 19,
-        "wow_change": -1,
-        "wow_pct": -5.3,
+        "wow_prev": 18,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 19,
         "mom_change": -1,
         "mom_pct": -5.3,
@@ -1637,17 +1656,17 @@
         "trend": "declining"
       },
       "Sand Dollar Real Estate": {
-        "current": 67,
-        "wow_prev": 69,
-        "wow_change": -2,
-        "wow_pct": -2.9,
-        "mom_prev": 69,
-        "mom_change": -2,
-        "mom_pct": -2.9,
+        "current": 64,
+        "wow_prev": 67,
+        "wow_change": -3,
+        "wow_pct": -4.5,
+        "mom_prev": 70,
+        "mom_change": -6,
+        "mom_pct": -8.6,
         "first_date": "2026-03-18",
         "first": 72,
-        "all_time_change": -5,
-        "all_time_pct": -6.9,
+        "all_time_change": -8,
+        "all_time_pct": -11.1,
         "trend": "declining"
       },
       "Seagrass Property Rentals": {
@@ -1693,41 +1712,41 @@
         "trend": "declining"
       },
       "Vacasa": {
-        "current": 108,
-        "wow_prev": 111,
-        "wow_change": -3,
-        "wow_pct": -2.7,
-        "mom_prev": 112,
-        "mom_change": -4,
-        "mom_pct": -3.6,
+        "current": 113,
+        "wow_prev": 110,
+        "wow_change": 3,
+        "wow_pct": 2.7,
+        "mom_prev": 109,
+        "mom_change": 4,
+        "mom_pct": 3.7,
         "first_date": "2026-03-18",
         "first": 88,
-        "all_time_change": 20,
-        "all_time_pct": 22.7,
-        "trend": "declining"
+        "all_time_change": 25,
+        "all_time_pct": 28.4,
+        "trend": "growing"
       },
       "Evolve Vacation Rentals": {
-        "current": 75,
+        "current": 76,
         "wow_prev": 74,
-        "wow_change": 1,
-        "wow_pct": 1.4,
+        "wow_change": 2,
+        "wow_pct": 2.7,
         "mom_prev": 73,
-        "mom_change": 2,
-        "mom_pct": 2.7,
+        "mom_change": 3,
+        "mom_pct": 4.1,
         "first_date": "2026-03-19",
         "first": 69,
-        "all_time_change": 6,
-        "all_time_pct": 8.7,
+        "all_time_change": 7,
+        "all_time_pct": 10.1,
         "trend": "growing"
       },
       "Goose Rocks Beach Rentals": {
         "current": 47,
-        "wow_prev": 49,
-        "wow_change": -2,
-        "wow_pct": -4.1,
-        "mom_prev": 48,
-        "mom_change": -1,
-        "mom_pct": -2.1,
+        "wow_prev": 48,
+        "wow_change": -1,
+        "wow_pct": -2.1,
+        "mom_prev": 49,
+        "mom_change": -2,
+        "mom_pct": -4.1,
         "first_date": "2026-03-19",
         "first": 47,
         "all_time_change": 0,
@@ -1795,42 +1814,42 @@
         "wow_prev": 49,
         "wow_change": 0,
         "wow_pct": 0.0,
-        "mom_prev": 48,
-        "mom_change": 1,
-        "mom_pct": 2.1,
+        "mom_prev": 49,
+        "mom_change": 0,
+        "mom_pct": 0.0,
         "first_date": "2026-04-08",
         "first": 40,
         "all_time_change": 9,
         "all_time_pct": 22.5,
-        "trend": "growing"
-      },
-      "TopHost Vacation Rentals": {
-        "current": 30,
-        "wow_prev": 30,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 30,
-        "mom_change": 0,
-        "mom_pct": 0.0,
-        "first_date": "2026-04-08",
-        "first": 28,
-        "all_time_change": 2,
-        "all_time_pct": 7.1,
         "trend": "stable"
       },
+      "TopHost Vacation Rentals": {
+        "current": 31,
+        "wow_prev": 30,
+        "wow_change": 1,
+        "wow_pct": 3.3,
+        "mom_prev": 30,
+        "mom_change": 1,
+        "mom_pct": 3.3,
+        "first_date": "2026-04-08",
+        "first": 28,
+        "all_time_change": 3,
+        "all_time_pct": 10.7,
+        "trend": "growing"
+      },
       "Ocean Park Realty": {
-        "current": 76,
-        "wow_prev": 74,
-        "wow_change": 2,
-        "wow_pct": 2.7,
-        "mom_prev": 71,
-        "mom_change": 5,
-        "mom_pct": 7.0,
+        "current": 74,
+        "wow_prev": 69,
+        "wow_change": 5,
+        "wow_pct": 7.2,
+        "mom_prev": 78,
+        "mom_change": -4,
+        "mom_pct": -5.1,
         "first_date": "2026-04-26",
         "first": 74,
-        "all_time_change": 2,
-        "all_time_pct": 2.7,
-        "trend": "growing"
+        "all_time_change": 0,
+        "all_time_pct": 0.0,
+        "trend": "declining"
       }
     },
     "growing": [
@@ -1840,9 +1859,9 @@
         "wow_prev": 72,
         "wow_change": 0,
         "wow_pct": 0.0,
-        "mom_prev": 66,
-        "mom_change": 6,
-        "mom_pct": 9.1,
+        "mom_prev": 68,
+        "mom_change": 4,
+        "mom_pct": 5.9,
         "first_date": "2026-03-18",
         "first": 77,
         "all_time_change": -5,
@@ -1850,18 +1869,33 @@
         "trend": "growing"
       },
       {
-        "name": "Ocean Park Realty",
+        "name": "Vacasa",
+        "current": 113,
+        "wow_prev": 110,
+        "wow_change": 3,
+        "wow_pct": 2.7,
+        "mom_prev": 109,
+        "mom_change": 4,
+        "mom_pct": 3.7,
+        "first_date": "2026-03-18",
+        "first": 88,
+        "all_time_change": 25,
+        "all_time_pct": 28.4,
+        "trend": "growing"
+      },
+      {
+        "name": "Evolve Vacation Rentals",
         "current": 76,
         "wow_prev": 74,
         "wow_change": 2,
         "wow_pct": 2.7,
-        "mom_prev": 71,
-        "mom_change": 5,
-        "mom_pct": 7.0,
-        "first_date": "2026-04-26",
-        "first": 74,
-        "all_time_change": 2,
-        "all_time_pct": 2.7,
+        "mom_prev": 73,
+        "mom_change": 3,
+        "mom_pct": 4.1,
+        "first_date": "2026-03-19",
+        "first": 69,
+        "all_time_change": 7,
+        "all_time_pct": 10.1,
         "trend": "growing"
       },
       {
@@ -1882,9 +1916,9 @@
       {
         "name": "Kennebunk Beach Realty",
         "current": 22,
-        "wow_prev": 17,
-        "wow_change": 5,
-        "wow_pct": 29.4,
+        "wow_prev": 22,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 20,
         "mom_change": 2,
         "mom_pct": 10.0,
@@ -1892,36 +1926,6 @@
         "first": 19,
         "all_time_change": 3,
         "all_time_pct": 15.8,
-        "trend": "growing"
-      },
-      {
-        "name": "Evolve Vacation Rentals",
-        "current": 75,
-        "wow_prev": 74,
-        "wow_change": 1,
-        "wow_pct": 1.4,
-        "mom_prev": 73,
-        "mom_change": 2,
-        "mom_pct": 2.7,
-        "first_date": "2026-03-19",
-        "first": 69,
-        "all_time_change": 6,
-        "all_time_pct": 8.7,
-        "trend": "growing"
-      },
-      {
-        "name": "Anchor Real Estate Rentals",
-        "current": 58,
-        "wow_prev": 57,
-        "wow_change": 1,
-        "wow_pct": 1.8,
-        "mom_prev": 57,
-        "mom_change": 1,
-        "mom_pct": 1.8,
-        "first_date": "2026-03-18",
-        "first": 47,
-        "all_time_change": 11,
-        "all_time_pct": 23.4,
         "trend": "growing"
       },
       {
@@ -1940,21 +1944,6 @@
         "trend": "growing"
       },
       {
-        "name": "Coastline Vacation Rentals",
-        "current": 55,
-        "wow_prev": 54,
-        "wow_change": 1,
-        "wow_pct": 1.9,
-        "mom_prev": 54,
-        "mom_change": 1,
-        "mom_pct": 1.9,
-        "first_date": "2026-03-18",
-        "first": 49,
-        "all_time_change": 6,
-        "all_time_pct": 12.2,
-        "trend": "growing"
-      },
-      {
         "name": "Jean Knapp Rentals",
         "current": 48,
         "wow_prev": 47,
@@ -1970,22 +1959,52 @@
         "trend": "growing"
       },
       {
-        "name": "KMA Property Group",
-        "current": 49,
-        "wow_prev": 49,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 48,
+        "name": "KPort Concierge",
+        "current": 46,
+        "wow_prev": 45,
+        "wow_change": 1,
+        "wow_pct": 2.2,
+        "mom_prev": 45,
         "mom_change": 1,
-        "mom_pct": 2.1,
+        "mom_pct": 2.2,
+        "first_date": "2026-03-18",
+        "first": 54,
+        "all_time_change": -8,
+        "all_time_pct": -14.8,
+        "trend": "growing"
+      },
+      {
+        "name": "TopHost Vacation Rentals",
+        "current": 31,
+        "wow_prev": 30,
+        "wow_change": 1,
+        "wow_pct": 3.3,
+        "mom_prev": 30,
+        "mom_change": 1,
+        "mom_pct": 3.3,
         "first_date": "2026-04-08",
-        "first": 40,
-        "all_time_change": 9,
-        "all_time_pct": 22.5,
+        "first": 28,
+        "all_time_change": 3,
+        "all_time_pct": 10.7,
         "trend": "growing"
       }
     ],
     "declining": [
+      {
+        "name": "Sand Dollar Real Estate",
+        "current": 64,
+        "wow_prev": 67,
+        "wow_change": -3,
+        "wow_pct": -4.5,
+        "mom_prev": 70,
+        "mom_change": -6,
+        "mom_pct": -8.6,
+        "first_date": "2026-03-18",
+        "first": 72,
+        "all_time_change": -8,
+        "all_time_pct": -11.1,
+        "trend": "declining"
+      },
       {
         "name": "Tamarack Rentals",
         "current": 45,
@@ -2002,18 +2021,18 @@
         "trend": "declining"
       },
       {
-        "name": "Vacasa",
-        "current": 108,
-        "wow_prev": 111,
-        "wow_change": -3,
-        "wow_pct": -2.7,
-        "mom_prev": 112,
+        "name": "Ocean Park Realty",
+        "current": 74,
+        "wow_prev": 69,
+        "wow_change": 5,
+        "wow_pct": 7.2,
+        "mom_prev": 78,
         "mom_change": -4,
-        "mom_pct": -3.6,
-        "first_date": "2026-03-18",
-        "first": 88,
-        "all_time_change": 20,
-        "all_time_pct": 22.7,
+        "mom_pct": -5.1,
+        "first_date": "2026-04-26",
+        "first": 74,
+        "all_time_change": 0,
+        "all_time_pct": 0.0,
         "trend": "declining"
       },
       {
@@ -2047,26 +2066,26 @@
         "trend": "declining"
       },
       {
-        "name": "Sand Dollar Real Estate",
-        "current": 67,
-        "wow_prev": 69,
-        "wow_change": -2,
-        "wow_pct": -2.9,
-        "mom_prev": 69,
+        "name": "Goose Rocks Beach Rentals",
+        "current": 47,
+        "wow_prev": 48,
+        "wow_change": -1,
+        "wow_pct": -2.1,
+        "mom_prev": 49,
         "mom_change": -2,
-        "mom_pct": -2.9,
-        "first_date": "2026-03-18",
-        "first": 72,
-        "all_time_change": -5,
-        "all_time_pct": -6.9,
+        "mom_pct": -4.1,
+        "first_date": "2026-03-19",
+        "first": 47,
+        "all_time_change": 0,
+        "all_time_pct": 0.0,
         "trend": "declining"
       },
       {
         "name": "Maine Street Property Management",
         "current": 18,
-        "wow_prev": 19,
-        "wow_change": -1,
-        "wow_pct": -5.3,
+        "wow_prev": 18,
+        "wow_change": 0,
+        "wow_pct": 0.0,
         "mom_prev": 19,
         "mom_change": -1,
         "mom_pct": -5.3,
@@ -2075,37 +2094,37 @@
         "all_time_change": -4,
         "all_time_pct": -18.2,
         "trend": "declining"
-      },
-      {
-        "name": "Goose Rocks Beach Rentals",
-        "current": 47,
-        "wow_prev": 49,
-        "wow_change": -2,
-        "wow_pct": -4.1,
-        "mom_prev": 48,
-        "mom_change": -1,
-        "mom_pct": -2.1,
-        "first_date": "2026-03-19",
-        "first": 47,
-        "all_time_change": 0,
-        "all_time_pct": 0.0,
-        "trend": "declining"
       }
     ],
     "stable": [
       {
-        "name": "KPort Concierge",
-        "current": 45,
-        "wow_prev": 45,
-        "wow_change": 0,
-        "wow_pct": 0.0,
-        "mom_prev": 45,
+        "name": "Anchor Real Estate Rentals",
+        "current": 57,
+        "wow_prev": 58,
+        "wow_change": -1,
+        "wow_pct": -1.7,
+        "mom_prev": 57,
         "mom_change": 0,
         "mom_pct": 0.0,
         "first_date": "2026-03-18",
-        "first": 54,
-        "all_time_change": -9,
-        "all_time_pct": -16.7,
+        "first": 47,
+        "all_time_change": 10,
+        "all_time_pct": 21.3,
+        "trend": "stable"
+      },
+      {
+        "name": "Coastline Vacation Rentals",
+        "current": 54,
+        "wow_prev": 54,
+        "wow_change": 0,
+        "wow_pct": 0.0,
+        "mom_prev": 54,
+        "mom_change": 0,
+        "mom_pct": 0.0,
+        "first_date": "2026-03-18",
+        "first": 49,
+        "all_time_change": 5,
+        "all_time_pct": 10.2,
         "trend": "stable"
       },
       {
@@ -2229,32 +2248,32 @@
         "trend": "stable"
       },
       {
-        "name": "TopHost Vacation Rentals",
-        "current": 30,
-        "wow_prev": 30,
+        "name": "KMA Property Group",
+        "current": 49,
+        "wow_prev": 49,
         "wow_change": 0,
         "wow_pct": 0.0,
-        "mom_prev": 30,
+        "mom_prev": 49,
         "mom_change": 0,
         "mom_pct": 0.0,
         "first_date": "2026-04-08",
-        "first": 28,
-        "all_time_change": 2,
-        "all_time_pct": 7.1,
+        "first": 40,
+        "all_time_change": 9,
+        "all_time_pct": 22.5,
         "trend": "stable"
       }
     ]
   },
   "health_scores": {
     "Vacasa": {
-      "score": 33,
-      "rating": "watch",
+      "score": 69,
+      "rating": "stable",
       "size_score": 100,
-      "trend_score": 7.300000000000001,
+      "trend_score": 98.4,
       "stability_score": 0,
-      "churn_rate": 238.0,
-      "gross_gained": 138,
-      "gross_lost": 119
+      "churn_rate": 227.4,
+      "gross_gained": 140,
+      "gross_lost": 117
     },
     "Garnsey Brothers": {
       "score": 50,
@@ -2266,25 +2285,25 @@
       "gross_gained": 5,
       "gross_lost": 7
     },
-    "Ocean Park Realty": {
-      "score": 57,
-      "rating": "stable",
-      "size_score": 94,
-      "trend_score": 72.7,
-      "stability_score": 0,
-      "churn_rate": 31.6,
-      "gross_gained": 13,
-      "gross_lost": 11
-    },
     "Evolve Vacation Rentals": {
       "score": 60,
       "rating": "stable",
       "size_score": 94,
-      "trend_score": 78.7,
+      "trend_score": 80.1,
       "stability_score": 0,
-      "churn_rate": 45.3,
-      "gross_gained": 20,
+      "churn_rate": 46.1,
+      "gross_gained": 21,
       "gross_lost": 14
+    },
+    "Ocean Park Realty": {
+      "score": 40,
+      "rating": "watch",
+      "size_score": 93,
+      "trend_score": 30,
+      "stability_score": 0,
+      "churn_rate": 35.1,
+      "gross_gained": 13,
+      "gross_lost": 13
     },
     "Maine Seaside Rentals": {
       "score": 58,
@@ -2297,24 +2316,24 @@
       "gross_lost": 13
     },
     "Sand Dollar Real Estate": {
-      "score": 37,
+      "score": 35,
       "rating": "watch",
-      "size_score": 91,
-      "trend_score": 23.1,
+      "size_score": 90,
+      "trend_score": 18.9,
       "stability_score": 0,
-      "churn_rate": 22.4,
+      "churn_rate": 28.1,
       "gross_gained": 5,
-      "gross_lost": 10
+      "gross_lost": 13
     },
     "Anchor Real Estate Rentals": {
-      "score": 64,
-      "rating": "stable",
+      "score": 46,
+      "rating": "watch",
       "size_score": 88,
-      "trend_score": 93.4,
+      "trend_score": 50,
       "stability_score": 0,
-      "churn_rate": 50.0,
+      "churn_rate": 52.6,
       "gross_gained": 20,
-      "gross_lost": 9
+      "gross_lost": 10
     },
     "Bayley Vacation Rentals": {
       "score": 78,
@@ -2327,14 +2346,14 @@
       "gross_lost": 0
     },
     "Coastline Vacation Rentals": {
-      "score": 59,
-      "rating": "stable",
+      "score": 46,
+      "rating": "watch",
       "size_score": 87,
-      "trend_score": 82.2,
+      "trend_score": 50,
       "stability_score": 0,
-      "churn_rate": 36.4,
+      "churn_rate": 38.9,
       "gross_gained": 13,
-      "gross_lost": 7
+      "gross_lost": 8
     },
     "Salt & Shine Vacation Rentals": {
       "score": 34,
@@ -2357,10 +2376,10 @@
       "gross_lost": 0
     },
     "KMA Property Group": {
-      "score": 62,
-      "rating": "stable",
+      "score": 46,
+      "rating": "watch",
       "size_score": 85,
-      "trend_score": 92.5,
+      "trend_score": 50,
       "stability_score": 0,
       "churn_rate": 26.5,
       "gross_gained": 11,
@@ -2387,13 +2406,13 @@
       "gross_lost": 3
     },
     "KPort Concierge": {
-      "score": 45,
-      "rating": "watch",
+      "score": 59,
+      "rating": "stable",
       "size_score": 83,
-      "trend_score": 50,
+      "trend_score": 84.8,
       "stability_score": 0,
-      "churn_rate": 57.8,
-      "gross_gained": 8,
+      "churn_rate": 58.7,
+      "gross_gained": 9,
       "gross_lost": 18
     },
     "Tamarack Rentals": {
@@ -2447,13 +2466,13 @@
       "gross_lost": 0
     },
     "TopHost Vacation Rentals": {
-      "score": 42,
-      "rating": "watch",
-      "size_score": 74,
-      "trend_score": 50,
+      "score": 55,
+      "rating": "stable",
+      "size_score": 75,
+      "trend_score": 80.7,
       "stability_score": 0,
-      "churn_rate": 26.7,
-      "gross_gained": 5,
+      "churn_rate": 29.0,
+      "gross_gained": 6,
       "gross_lost": 3
     },
     "KPT Luxury Properties": {
@@ -2520,7 +2539,7 @@
   "towns": [
     {
       "town": "Wells",
-      "total": 200,
+      "total": 196,
       "competitor_count": 14,
       "top_competitor": "Garnsey Brothers",
       "top_competitor_count": 84,
@@ -2528,57 +2547,57 @@
         {
           "name": "Garnsey Brothers",
           "count": 84,
-          "share": 42.0
+          "share": 42.9
         },
         {
           "name": "Ocean Dreams Maine",
           "count": 30,
-          "share": 15.0
+          "share": 15.3
         },
         {
           "name": "Evolve Vacation Rentals",
-          "count": 18,
-          "share": 9.0
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 13,
-          "share": 6.5
+          "count": 19,
+          "share": 9.7
         },
         {
           "name": "Coastline Vacation Rentals",
           "count": 10,
-          "share": 5.0
+          "share": 5.1
+        },
+        {
+          "name": "Vacasa",
+          "count": 9,
+          "share": 4.6
         },
         {
           "name": "Anchor Real Estate Rentals",
           "count": 8,
-          "share": 4.0
+          "share": 4.1
         },
         {
           "name": "Salt & Shine Vacation Rentals",
           "count": 8,
-          "share": 4.0
+          "share": 4.1
         },
         {
-          "name": "Vacasa",
-          "count": 8,
-          "share": 4.0
+          "name": "Grand Welcome (Our Company)",
+          "count": 7,
+          "share": 3.6
         },
         {
           "name": "Jean Knapp Rentals",
           "count": 6,
-          "share": 3.0
+          "share": 3.1
         },
         {
           "name": "KMA Property Group",
           "count": 6,
-          "share": 3.0
+          "share": 3.1
         },
         {
           "name": "Maine Street Property Management",
           "count": 6,
-          "share": 3.0
+          "share": 3.1
         },
         {
           "name": "Coastal Getaways",
@@ -2599,15 +2618,20 @@
     },
     {
       "town": "Old Orchard Beach",
-      "total": 184,
+      "total": 183,
       "competitor_count": 7,
       "top_competitor": "Ocean Park Realty",
-      "top_competitor_count": 76,
+      "top_competitor_count": 74,
       "competitors": [
         {
           "name": "Ocean Park Realty",
-          "count": 76,
-          "share": 41.3
+          "count": 74,
+          "share": 40.4
+        },
+        {
+          "name": "Vacasa",
+          "count": 32,
+          "share": 17.5
         },
         {
           "name": "Evolve Vacation Rentals",
@@ -2615,14 +2639,9 @@
           "share": 15.8
         },
         {
-          "name": "Vacasa",
-          "count": 28,
-          "share": 15.2
-        },
-        {
           "name": "Seashore Property Management",
           "count": 21,
-          "share": 11.4
+          "share": 11.5
         },
         {
           "name": "Tamarack Rentals",
@@ -2632,69 +2651,69 @@
         {
           "name": "Bayley Vacation Rentals",
           "count": 8,
-          "share": 4.3
+          "share": 4.4
         },
         {
           "name": "Grand Welcome (Our Company)",
-          "count": 4,
-          "share": 2.2
+          "count": 1,
+          "share": 0.5
         }
       ]
     },
     {
       "town": "Kennebunkport",
-      "total": 171,
+      "total": 163,
       "competitor_count": 11,
       "top_competitor": "Sand Dollar Real Estate",
-      "top_competitor_count": 65,
+      "top_competitor_count": 62,
       "competitors": [
         {
           "name": "Sand Dollar Real Estate",
-          "count": 65,
+          "count": 62,
           "share": 38.0
         },
         {
           "name": "Goose Rocks Beach Rentals",
           "count": 26,
-          "share": 15.2
+          "share": 16.0
         },
         {
           "name": "KPort Concierge",
           "count": 15,
-          "share": 8.8
+          "share": 9.2
         },
         {
           "name": "KPT Luxury Properties",
           "count": 13,
-          "share": 7.6
+          "share": 8.0
         },
         {
           "name": "Vacasa",
           "count": 13,
-          "share": 7.6
-        },
-        {
-          "name": "Coastline Vacation Rentals",
-          "count": 11,
-          "share": 6.4
+          "share": 8.0
         },
         {
           "name": "Seagrass Property Rentals",
           "count": 11,
-          "share": 6.4
+          "share": 6.7
         },
         {
-          "name": "Grand Welcome (Our Company)",
-          "count": 7,
-          "share": 4.1
+          "name": "Coastline Vacation Rentals",
+          "count": 10,
+          "share": 6.1
         },
         {
           "name": "Kennebunk Beach Realty",
           "count": 4,
-          "share": 2.3
+          "share": 2.5
         },
         {
           "name": "Evolve Vacation Rentals",
+          "count": 3,
+          "share": 1.8
+        },
+        {
+          "name": "Grand Welcome (Our Company)",
           "count": 3,
           "share": 1.8
         },
@@ -2707,7 +2726,7 @@
     },
     {
       "town": "York",
-      "total": 165,
+      "total": 160,
       "competitor_count": 10,
       "top_competitor": "Salt & Shine Vacation Rentals",
       "top_competitor_count": 44,
@@ -2715,47 +2734,47 @@
         {
           "name": "Salt & Shine Vacation Rentals",
           "count": 44,
-          "share": 26.7
+          "share": 27.5
         },
         {
           "name": "Anchor Real Estate Rentals",
-          "count": 30,
-          "share": 18.2
+          "count": 29,
+          "share": 18.1
         },
         {
           "name": "Coastal Getaways",
           "count": 27,
-          "share": 16.4
+          "share": 16.9
         },
         {
           "name": "Vacasa",
-          "count": 24,
-          "share": 14.5
+          "count": 25,
+          "share": 15.6
         },
         {
           "name": "KMA Property Group",
           "count": 11,
-          "share": 6.7
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 10,
-          "share": 6.1
+          "share": 6.9
         },
         {
           "name": "Evolve Vacation Rentals",
           "count": 8,
-          "share": 4.8
+          "share": 5.0
+        },
+        {
+          "name": "Grand Welcome (Our Company)",
+          "count": 5,
+          "share": 3.1
         },
         {
           "name": "Jean Knapp Rentals",
           "count": 5,
-          "share": 3.0
+          "share": 3.1
         },
         {
           "name": "Maine Street Property Management",
           "count": 4,
-          "share": 2.4
+          "share": 2.5
         },
         {
           "name": "Ocean Dreams Maine",
@@ -2766,7 +2785,7 @@
     },
     {
       "town": "Kennebunk",
-      "total": 138,
+      "total": 137,
       "competitor_count": 15,
       "top_competitor": "Coastline Vacation Rentals",
       "top_competitor_count": 26,
@@ -2774,32 +2793,32 @@
         {
           "name": "Coastline Vacation Rentals",
           "count": 26,
-          "share": 18.8
+          "share": 19.0
         },
         {
           "name": "Goose Rocks Beach Rentals",
           "count": 21,
-          "share": 15.2
+          "share": 15.3
         },
         {
           "name": "Kennebunk Beach Realty",
           "count": 18,
-          "share": 13.0
+          "share": 13.1
         },
         {
           "name": "Seagrass Property Rentals",
           "count": 18,
-          "share": 13.0
+          "share": 13.1
         },
         {
           "name": "KPT Luxury Properties",
           "count": 16,
-          "share": 11.6
+          "share": 11.7
         },
         {
           "name": "KPort Concierge",
           "count": 14,
-          "share": 10.1
+          "share": 10.2
         },
         {
           "name": "Evolve Vacation Rentals",
@@ -2818,8 +2837,8 @@
         },
         {
           "name": "Grand Welcome (Our Company)",
-          "count": 4,
-          "share": 2.9
+          "count": 3,
+          "share": 2.2
         },
         {
           "name": "Vacasa",
@@ -2850,7 +2869,7 @@
     },
     {
       "town": "Ogunquit",
-      "total": 124,
+      "total": 122,
       "competitor_count": 13,
       "top_competitor": "Jean Knapp Rentals",
       "top_competitor_count": 37,
@@ -2858,47 +2877,47 @@
         {
           "name": "Jean Knapp Rentals",
           "count": 37,
-          "share": 29.8
+          "share": 30.3
         },
         {
           "name": "Ogunquit Rental Properties",
           "count": 34,
-          "share": 27.4
+          "share": 27.9
         },
         {
           "name": "Anchor Real Estate Rentals",
           "count": 17,
-          "share": 13.7
+          "share": 13.9
         },
         {
           "name": "Maine Street Property Management",
           "count": 8,
-          "share": 6.5
+          "share": 6.6
         },
         {
           "name": "Vacasa",
           "count": 8,
-          "share": 6.5
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 5,
-          "share": 4.0
+          "share": 6.6
         },
         {
           "name": "Coastline Vacation Rentals",
           "count": 4,
-          "share": 3.2
+          "share": 3.3
         },
         {
           "name": "KMA Property Group",
           "count": 4,
-          "share": 3.2
+          "share": 3.3
         },
         {
           "name": "Evolve Vacation Rentals",
           "count": 3,
-          "share": 2.4
+          "share": 2.5
+        },
+        {
+          "name": "Grand Welcome (Our Company)",
+          "count": 3,
+          "share": 2.5
         },
         {
           "name": "Coastal Getaways",
@@ -2968,7 +2987,7 @@
     },
     {
       "town": "Saco",
-      "total": 73,
+      "total": 72,
       "competitor_count": 7,
       "top_competitor": "Tamarack Rentals",
       "top_competitor_count": 27,
@@ -2976,37 +2995,37 @@
         {
           "name": "Tamarack Rentals",
           "count": 27,
-          "share": 37.0
+          "share": 37.5
         },
         {
           "name": "Saco Bay Rentals",
           "count": 25,
-          "share": 34.2
+          "share": 34.7
         },
         {
           "name": "Vacasa",
-          "count": 9,
-          "share": 12.3
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 4,
-          "share": 5.5
+          "count": 10,
+          "share": 13.9
         },
         {
           "name": "Bayley Vacation Rentals",
           "count": 3,
-          "share": 4.1
+          "share": 4.2
         },
         {
           "name": "TopHost Vacation Rentals",
           "count": 3,
-          "share": 4.1
+          "share": 4.2
         },
         {
           "name": "Evolve Vacation Rentals",
           "count": 2,
-          "share": 2.7
+          "share": 2.8
+        },
+        {
+          "name": "Grand Welcome (Our Company)",
+          "count": 2,
+          "share": 2.8
         }
       ]
     },
@@ -3031,88 +3050,49 @@
     },
     {
       "town": "Scarborough",
-      "total": 26,
-      "competitor_count": 5,
+      "total": 24,
+      "competitor_count": 4,
       "top_competitor": "Bayley Vacation Rentals",
       "top_competitor_count": 20,
       "competitors": [
         {
           "name": "Bayley Vacation Rentals",
           "count": 20,
-          "share": 76.9
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 2,
-          "share": 7.7
+          "share": 83.3
         },
         {
           "name": "KMA Property Group",
           "count": 2,
-          "share": 7.7
+          "share": 8.3
         },
         {
           "name": "TopHost Vacation Rentals",
           "count": 1,
-          "share": 3.8
+          "share": 4.2
         },
         {
           "name": "Vacasa",
           "count": 1,
-          "share": 3.8
+          "share": 4.2
         }
       ]
     },
     {
       "town": "Kittery",
-      "total": 10,
-      "competitor_count": 3,
+      "total": 7,
+      "competitor_count": 2,
       "top_competitor": "Vacasa",
-      "top_competitor_count": 7,
+      "top_competitor_count": 5,
       "competitors": [
         {
           "name": "Vacasa",
-          "count": 7,
-          "share": 70.0
+          "count": 5,
+          "share": 71.4
         },
         {
           "name": "Anchor Real Estate Rentals",
           "count": 2,
-          "share": 20.0
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 1,
-          "share": 10.0
-        }
-      ]
-    },
-    {
-      "town": "Arundel",
-      "total": 4,
-      "competitor_count": 4,
-      "top_competitor": "Evolve Vacation Rentals",
-      "top_competitor_count": 1,
-      "competitors": [
-        {
-          "name": "Evolve Vacation Rentals",
-          "count": 1,
-          "share": 25.0
-        },
-        {
-          "name": "Grand Welcome (Our Company)",
-          "count": 1,
-          "share": 25.0
-        },
-        {
-          "name": "Seagrass Property Rentals",
-          "count": 1,
-          "share": 25.0
-        },
-        {
-          "name": "Vacasa",
-          "count": 1,
-          "share": 25.0
+          "share": 28.6
         }
       ]
     },
@@ -3125,6 +3105,20 @@
       "competitors": [
         {
           "name": "KMA Property Group",
+          "count": 4,
+          "share": 100.0
+        }
+      ]
+    },
+    {
+      "town": "Falmouth",
+      "total": 4,
+      "competitor_count": 1,
+      "top_competitor": "TopHost Vacation Rentals",
+      "top_competitor_count": 4,
+      "competitors": [
+        {
+          "name": "TopHost Vacation Rentals",
           "count": 4,
           "share": 100.0
         }
@@ -3164,6 +3158,30 @@
       ]
     },
     {
+      "town": "Arundel",
+      "total": 3,
+      "competitor_count": 3,
+      "top_competitor": "Evolve Vacation Rentals",
+      "top_competitor_count": 1,
+      "competitors": [
+        {
+          "name": "Evolve Vacation Rentals",
+          "count": 1,
+          "share": 33.3
+        },
+        {
+          "name": "Seagrass Property Rentals",
+          "count": 1,
+          "share": 33.3
+        },
+        {
+          "name": "Vacasa",
+          "count": 1,
+          "share": 33.3
+        }
+      ]
+    },
+    {
       "town": "Acton",
       "total": 3,
       "competitor_count": 1,
@@ -3186,20 +3204,6 @@
       "competitors": [
         {
           "name": "KMA Property Group",
-          "count": 3,
-          "share": 100.0
-        }
-      ]
-    },
-    {
-      "town": "Falmouth",
-      "total": 3,
-      "competitor_count": 1,
-      "top_competitor": "TopHost Vacation Rentals",
-      "top_competitor_count": 3,
-      "competitors": [
-        {
-          "name": "TopHost Vacation Rentals",
           "count": 3,
           "share": 100.0
         }
@@ -3433,190 +3437,190 @@
   "franchise": {
     "total_locations": 57,
     "active_locations": 57,
-    "total_properties": 2497,
-    "total_bedrooms": 6969,
+    "total_properties": 2492,
+    "total_bedrooms": 7200,
     "locations": [
       {
         "location": "The Ozarks",
         "slug": "branson-the-ozarks",
         "property_count": 418,
-        "total_bedrooms": 1080,
-        "avg_bedrooms": 2.6
+        "total_bedrooms": 1463,
+        "avg_bedrooms": 3.5
       },
       {
         "location": "Orlando",
         "slug": "florida-orlando",
-        "property_count": 166,
-        "total_bedrooms": 609,
+        "property_count": 165,
+        "total_bedrooms": 612,
         "avg_bedrooms": 3.7
       },
       {
         "location": "Cincinnati And Northern Kentucky",
         "slug": "ohio-cincinnati-and-northern-kentucky",
-        "property_count": 148,
-        "total_bedrooms": 493,
-        "avg_bedrooms": 3.3
+        "property_count": 149,
+        "total_bedrooms": 447,
+        "avg_bedrooms": 3.0
       },
       {
         "location": "Mammoth Lakes",
         "slug": "california-mammoth-lakes",
-        "property_count": 105,
-        "total_bedrooms": 201,
-        "avg_bedrooms": 1.9
+        "property_count": 99,
+        "total_bedrooms": 206,
+        "avg_bedrooms": 2.1
       },
       {
         "location": "Lake Of The Ozarks",
         "slug": "missouri-lake-of-the-ozarks",
-        "property_count": 99,
-        "total_bedrooms": 346,
-        "avg_bedrooms": 3.5
+        "property_count": 97,
+        "total_bedrooms": 299,
+        "avg_bedrooms": 3.1
       },
       {
         "location": "South Lake Tahoe",
         "slug": "california-south-lake-tahoe",
-        "property_count": 86,
-        "total_bedrooms": 244,
-        "avg_bedrooms": 2.8
+        "property_count": 87,
+        "total_bedrooms": 268,
+        "avg_bedrooms": 3.1
       },
       {
         "location": "Nashville",
         "slug": "tennessee-nashville",
-        "property_count": 85,
-        "total_bedrooms": 220,
-        "avg_bedrooms": 2.6
+        "property_count": 84,
+        "total_bedrooms": 245,
+        "avg_bedrooms": 2.9
       },
       {
         "location": "Nevada North Lake Tahoe",
         "slug": "california-nevada-north-lake-tahoe",
         "property_count": 82,
-        "total_bedrooms": 259,
-        "avg_bedrooms": 3.2
+        "total_bedrooms": 246,
+        "avg_bedrooms": 3.0
       },
       {
         "location": "Austin",
         "slug": "texas-austin",
-        "property_count": 76,
-        "total_bedrooms": 203,
-        "avg_bedrooms": 2.7
+        "property_count": 75,
+        "total_bedrooms": 162,
+        "avg_bedrooms": 2.2
       },
       {
         "location": "Hawaii",
         "slug": "hawaii",
-        "property_count": 72,
-        "total_bedrooms": 144,
-        "avg_bedrooms": 2.0
+        "property_count": 74,
+        "total_bedrooms": 166,
+        "avg_bedrooms": 2.2
       },
       {
         "location": "Columbus",
         "slug": "ohio-columbus",
         "property_count": 63,
-        "total_bedrooms": 215,
-        "avg_bedrooms": 3.4
+        "total_bedrooms": 136,
+        "avg_bedrooms": 2.2
+      },
+      {
+        "location": "Big Island",
+        "slug": "hawaii-big-island",
+        "property_count": 60,
+        "total_bedrooms": 105,
+        "avg_bedrooms": 1.8
       },
       {
         "location": "Smoky Mountains",
         "slug": "tennessee-smoky-mountains",
         "property_count": 59,
-        "total_bedrooms": 187,
-        "avg_bedrooms": 3.2
-      },
-      {
-        "location": "Big Island",
-        "slug": "hawaii-big-island",
-        "property_count": 58,
-        "total_bedrooms": 102,
-        "avg_bedrooms": 1.8
+        "total_bedrooms": 143,
+        "avg_bedrooms": 2.4
       },
       {
         "location": "New Braunfels",
         "slug": "texas-new-braunfels",
         "property_count": 52,
-        "total_bedrooms": 156,
-        "avg_bedrooms": 3.0
+        "total_bedrooms": 115,
+        "avg_bedrooms": 2.2
       },
       {
         "location": "Southern Coastal",
         "slug": "maine-southern-coastal",
         "property_count": 51,
-        "total_bedrooms": 174,
-        "avg_bedrooms": 3.4
+        "total_bedrooms": 212,
+        "avg_bedrooms": 4.2
       },
       {
         "location": "Glacier Country",
         "slug": "montana-glacier-country",
         "property_count": 47,
-        "total_bedrooms": 118,
-        "avg_bedrooms": 2.5
+        "total_bedrooms": 121,
+        "avg_bedrooms": 2.6
       },
       {
         "location": "Sea Ranch",
         "slug": "california-sea-ranch",
-        "property_count": 43,
-        "total_bedrooms": 100,
-        "avg_bedrooms": 2.3
+        "property_count": 42,
+        "total_bedrooms": 102,
+        "avg_bedrooms": 2.4
       },
       {
         "location": "Panama City Beach",
         "slug": "florida-panama-city-beach",
         "property_count": 41,
-        "total_bedrooms": 85,
-        "avg_bedrooms": 2.1
+        "total_bedrooms": 72,
+        "avg_bedrooms": 1.8
       },
       {
         "location": "Carolina Hilton Head Island",
         "slug": "south-carolina-hilton-head-island",
-        "property_count": 39,
-        "total_bedrooms": 117,
-        "avg_bedrooms": 3.0
+        "property_count": 38,
+        "total_bedrooms": 98,
+        "avg_bedrooms": 2.6
       },
       {
         "location": "Broken Bow",
         "slug": "oklahoma-broken-bow",
-        "property_count": 38,
-        "total_bedrooms": 95,
-        "avg_bedrooms": 2.5
+        "property_count": 37,
+        "total_bedrooms": 117,
+        "avg_bedrooms": 3.2
       },
       {
         "location": "Southern",
         "slug": "utah-southern",
         "property_count": 37,
-        "total_bedrooms": 111,
-        "avg_bedrooms": 3.0
+        "total_bedrooms": 123,
+        "avg_bedrooms": 3.3
       },
       {
         "location": "Galveston",
         "slug": "texas-galveston",
         "property_count": 36,
-        "total_bedrooms": 81,
+        "total_bedrooms": 78,
         "avg_bedrooms": 2.2
       },
       {
         "location": "Miami",
         "slug": "florida-miami",
         "property_count": 36,
-        "total_bedrooms": 68,
-        "avg_bedrooms": 1.9
+        "total_bedrooms": 56,
+        "avg_bedrooms": 1.5
       },
       {
         "location": "Palm Beach",
         "slug": "florida-palm-beach",
         "property_count": 33,
-        "total_bedrooms": 82,
-        "avg_bedrooms": 2.5
-      },
-      {
-        "location": "  Central Oregon",
-        "slug": "bend---central-oregon",
-        "property_count": 31,
-        "total_bedrooms": 85,
+        "total_bedrooms": 91,
         "avg_bedrooms": 2.8
       },
       {
         "location": "North Georgia Mountains",
         "slug": "georgia-north-georgia-mountains",
-        "property_count": 29,
-        "total_bedrooms": 92,
-        "avg_bedrooms": 3.2
+        "property_count": 32,
+        "total_bedrooms": 109,
+        "avg_bedrooms": 3.4
+      },
+      {
+        "location": "  Central Oregon",
+        "slug": "bend---central-oregon",
+        "property_count": 31,
+        "total_bedrooms": 72,
+        "avg_bedrooms": 2.3
       },
       {
         "location": "Palm Springs",
@@ -3629,8 +3633,8 @@
         "location": "Destin And Miramar Beach",
         "slug": "florida-destin-and-miramar-beach",
         "property_count": 28,
-        "total_bedrooms": 72,
-        "avg_bedrooms": 2.6
+        "total_bedrooms": 70,
+        "avg_bedrooms": 2.5
       },
       {
         "location": "Gulf Shores",
@@ -3640,109 +3644,109 @@
         "avg_bedrooms": 3.8
       },
       {
-        "location": "Port Aransas North Padre Island",
-        "slug": "texas-port-aransas-north-padre-island",
-        "property_count": 26,
-        "total_bedrooms": 78,
-        "avg_bedrooms": 3.0
-      },
-      {
         "location": "St Augustine",
         "slug": "florida-st-augustine",
         "property_count": 26,
-        "total_bedrooms": 72,
+        "total_bedrooms": 74,
         "avg_bedrooms": 2.8
+      },
+      {
+        "location": "Port Aransas North Padre Island",
+        "slug": "texas-port-aransas-north-padre-island",
+        "property_count": 25,
+        "total_bedrooms": 75,
+        "avg_bedrooms": 3.0
       },
       {
         "location": "Big Bear Lake Arrowhead",
         "slug": "california-big-bear-lake-arrowhead",
-        "property_count": 23,
-        "total_bedrooms": 65,
-        "avg_bedrooms": 2.8
+        "property_count": 24,
+        "total_bedrooms": 78,
+        "avg_bedrooms": 3.2
       },
       {
         "location": "Breckenridge",
         "slug": "colorado-breckenridge",
         "property_count": 23,
-        "total_bedrooms": 63,
-        "avg_bedrooms": 2.8
-      },
-      {
-        "location": "Lake Geneva",
-        "slug": "wisconsin-lake-geneva",
-        "property_count": 23,
-        "total_bedrooms": 69,
-        "avg_bedrooms": 3.0
+        "total_bedrooms": 61,
+        "avg_bedrooms": 2.7
       },
       {
         "location": "Long Beach",
         "slug": "california-long-beach",
         "property_count": 23,
-        "total_bedrooms": 59,
-        "avg_bedrooms": 2.6
+        "total_bedrooms": 67,
+        "avg_bedrooms": 2.9
+      },
+      {
+        "location": "Lake Geneva",
+        "slug": "wisconsin-lake-geneva",
+        "property_count": 22,
+        "total_bedrooms": 81,
+        "avg_bedrooms": 3.7
       },
       {
         "location": "Monterey Bay Sierra Foothills",
         "slug": "california-monterey-bay-sierra-foothills",
         "property_count": 20,
-        "total_bedrooms": 57,
-        "avg_bedrooms": 2.8
+        "total_bedrooms": 45,
+        "avg_bedrooms": 2.2
       },
       {
         "location": "Orange Beach",
         "slug": "alabama-orange-beach",
         "property_count": 20,
-        "total_bedrooms": 55,
-        "avg_bedrooms": 2.8
+        "total_bedrooms": 53,
+        "avg_bedrooms": 2.7
       },
       {
         "location": "Park City",
         "slug": "utah-park-city",
         "property_count": 20,
-        "total_bedrooms": 37,
-        "avg_bedrooms": 1.8
+        "total_bedrooms": 50,
+        "avg_bedrooms": 2.5
       },
       {
         "location": "Hill Country",
         "slug": "texas-hill-country",
         "property_count": 19,
-        "total_bedrooms": 51,
-        "avg_bedrooms": 2.7
+        "total_bedrooms": 59,
+        "avg_bedrooms": 3.1
       },
       {
         "location": "Hollywood Sunny Isles",
         "slug": "florida-hollywood-sunny-isles",
         "property_count": 19,
-        "total_bedrooms": 43,
-        "avg_bedrooms": 2.2
+        "total_bedrooms": 35,
+        "avg_bedrooms": 1.8
       },
       {
         "location": "Beaches",
         "slug": "delaware-beaches",
         "property_count": 17,
-        "total_bedrooms": 50,
-        "avg_bedrooms": 2.9
+        "total_bedrooms": 48,
+        "avg_bedrooms": 2.8
       },
       {
         "location": "Franklin",
         "slug": "tennessee-franklin",
         "property_count": 16,
-        "total_bedrooms": 54,
+        "total_bedrooms": 55,
         "avg_bedrooms": 3.4
       },
       {
         "location": "Vail Valley",
         "slug": "colorado-vail-valley",
         "property_count": 16,
-        "total_bedrooms": 52,
-        "avg_bedrooms": 3.2
+        "total_bedrooms": 56,
+        "avg_bedrooms": 3.5
       },
       {
         "location": "Oahu",
         "slug": "hawaii-oahu",
         "property_count": 14,
-        "total_bedrooms": 27,
-        "avg_bedrooms": 1.9
+        "total_bedrooms": 26,
+        "avg_bedrooms": 1.8
       },
       {
         "location": "Oceanside Carlsbad Encinitas",
@@ -3762,8 +3766,8 @@
         "location": "Santa Barbara",
         "slug": "california-santa-barbara",
         "property_count": 11,
-        "total_bedrooms": 29,
-        "avg_bedrooms": 2.6
+        "total_bedrooms": 30,
+        "avg_bedrooms": 2.7
       },
       {
         "location": "North Atlanta",
@@ -3782,9 +3786,9 @@
       {
         "location": "Indianapolis",
         "slug": "Indianapolis",
-        "property_count": 7,
-        "total_bedrooms": 23,
-        "avg_bedrooms": 3.3
+        "property_count": 8,
+        "total_bedrooms": 27,
+        "avg_bedrooms": 3.4
       },
       {
         "location": "Scottsdale",
@@ -5533,28 +5537,88 @@
         "Vail Valley": 16,
         "Winter Park And Grand County": 2,
         "Grand Welcome Total": 2497
+      },
+      "2026-12-27": {
+        "  Central Oregon": 31,
+        "Austin": 75,
+        "Beaches": 17,
+        "Big Bear Lake Arrowhead": 24,
+        "Big Island": 60,
+        "Breckenridge": 23,
+        "Broken Bow": 37,
+        "Cape Cod Falmouth Mashpee": 8,
+        "Carolina Hilton Head Island": 38,
+        "Carolina Lake Norman": 4,
+        "Cincinnati And Northern Kentucky": 149,
+        "Columbus": 63,
+        "Destin And Miramar Beach": 28,
+        "Franklin": 16,
+        "Galveston": 36,
+        "Glacier Country": 47,
+        "Gulf Shores": 26,
+        "Hawaii": 74,
+        "Hill Country": 19,
+        "Hollywood Sunny Isles": 19,
+        "Houston": 1,
+        "Indianapolis": 8,
+        "Lake Geneva": 22,
+        "Lake Of The Ozarks": 97,
+        "Long Beach": 23,
+        "Mammoth Lakes": 99,
+        "Mesa": 2,
+        "Miami": 36,
+        "Monterey Bay Sierra Foothills": 20,
+        "Nashville": 84,
+        "Nevada North Lake Tahoe": 82,
+        "New Braunfels": 52,
+        "Newport Beach": 13,
+        "North Atlanta": 9,
+        "North Georgia Mountains": 32,
+        "Oahu": 14,
+        "Oceanside Carlsbad Encinitas": 14,
+        "Orange Beach": 20,
+        "Orlando": 165,
+        "Palm Beach": 33,
+        "Palm Springs": 29,
+        "Panama City Beach": 41,
+        "Park City": 20,
+        "Port Aransas North Padre Island": 25,
+        "San Antonio": 2,
+        "Santa Barbara": 11,
+        "Scottsdale": 5,
+        "Sea Ranch": 42,
+        "Smoky Mountains": 59,
+        "South Lake Tahoe": 87,
+        "Southern": 37,
+        "Southern Coastal": 51,
+        "Space Coast": 1,
+        "St Augustine": 26,
+        "The Ozarks": 418,
+        "Vail Valley": 16,
+        "Winter Park And Grand County": 2,
+        "Grand Welcome Total": 2492
       }
     },
     "trends": {
-      "latest_date": "2026-12-20",
+      "latest_date": "2026-12-27",
       "comparison_dates": {
-        "week_ago": "2026-11-08",
+        "week_ago": "2026-12-13",
         "month_ago": "2026-11-08",
         "first": "2026-03-19"
       },
       "entities": {
         "Austin": {
-          "current": 76,
-          "wow_prev": 77,
+          "current": 75,
+          "wow_prev": 76,
           "wow_change": -1,
           "wow_pct": -1.3,
           "mom_prev": 77,
-          "mom_change": -1,
-          "mom_pct": -1.3,
+          "mom_change": -2,
+          "mom_pct": -2.6,
           "first_date": "2026-03-19",
           "first": 71,
-          "all_time_change": 5,
-          "all_time_pct": 7.0,
+          "all_time_change": 4,
+          "all_time_pct": 5.6,
           "trend": "declining"
         },
         "Beaches": {
@@ -5586,32 +5650,32 @@
           "trend": "declining"
         },
         "Big Bear Lake Arrowhead": {
-          "current": 23,
-          "wow_prev": 21,
-          "wow_change": 2,
-          "wow_pct": 9.5,
+          "current": 24,
+          "wow_prev": 23,
+          "wow_change": 1,
+          "wow_pct": 4.3,
           "mom_prev": 21,
-          "mom_change": 2,
-          "mom_pct": 9.5,
+          "mom_change": 3,
+          "mom_pct": 14.3,
           "first_date": "2026-03-19",
           "first": 20,
-          "all_time_change": 3,
-          "all_time_pct": 15.0,
+          "all_time_change": 4,
+          "all_time_pct": 20.0,
           "trend": "growing"
         },
         "Big Island": {
-          "current": 58,
-          "wow_prev": 58,
-          "wow_change": 0,
-          "wow_pct": 0.0,
+          "current": 60,
+          "wow_prev": 57,
+          "wow_change": 3,
+          "wow_pct": 5.3,
           "mom_prev": 58,
-          "mom_change": 0,
-          "mom_pct": 0.0,
+          "mom_change": 2,
+          "mom_pct": 3.4,
           "first_date": "2026-03-19",
           "first": 58,
-          "all_time_change": 0,
-          "all_time_pct": 0.0,
-          "trend": "stable"
+          "all_time_change": 2,
+          "all_time_pct": 3.4,
+          "trend": "growing"
         },
         "Branson": {
           "current": 389,
@@ -5642,18 +5706,18 @@
           "trend": "stable"
         },
         "Broken Bow": {
-          "current": 38,
+          "current": 37,
           "wow_prev": 38,
-          "wow_change": 0,
-          "wow_pct": 0.0,
+          "wow_change": -1,
+          "wow_pct": -2.6,
           "mom_prev": 38,
-          "mom_change": 0,
-          "mom_pct": 0.0,
+          "mom_change": -1,
+          "mom_pct": -2.6,
           "first_date": "2026-03-19",
           "first": 32,
-          "all_time_change": 6,
-          "all_time_pct": 18.8,
-          "trend": "stable"
+          "all_time_change": 5,
+          "all_time_pct": 15.6,
+          "trend": "declining"
         },
         "Cape Cod Falmouth Mashpee": {
           "current": 8,
@@ -5670,17 +5734,17 @@
           "trend": "stable"
         },
         "Carolina Hilton Head Island": {
-          "current": 39,
-          "wow_prev": 40,
-          "wow_change": -1,
-          "wow_pct": -2.5,
+          "current": 38,
+          "wow_prev": 38,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 40,
-          "mom_change": -1,
-          "mom_pct": -2.5,
+          "mom_change": -2,
+          "mom_pct": -5.0,
           "first_date": "2026-03-19",
           "first": 41,
-          "all_time_change": -2,
-          "all_time_pct": -4.9,
+          "all_time_change": -3,
+          "all_time_pct": -7.3,
           "trend": "declining"
         },
         "Carolina Lake Norman": {
@@ -5699,9 +5763,9 @@
         },
         "Destin And Miramar Beach": {
           "current": 28,
-          "wow_prev": 27,
-          "wow_change": 1,
-          "wow_pct": 3.7,
+          "wow_prev": 28,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 27,
           "mom_change": 1,
           "mom_pct": 3.7,
@@ -5713,9 +5777,9 @@
         },
         "Franklin": {
           "current": 16,
-          "wow_prev": 15,
-          "wow_change": 1,
-          "wow_pct": 6.7,
+          "wow_prev": 16,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 15,
           "mom_change": 1,
           "mom_pct": 6.7,
@@ -5727,9 +5791,9 @@
         },
         "Galveston": {
           "current": 36,
-          "wow_prev": 35,
-          "wow_change": 1,
-          "wow_pct": 2.9,
+          "wow_prev": 36,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 35,
           "mom_change": 1,
           "mom_pct": 2.9,
@@ -5755,9 +5819,9 @@
         },
         "Gulf Shores": {
           "current": 26,
-          "wow_prev": 25,
-          "wow_change": 1,
-          "wow_pct": 4.0,
+          "wow_prev": 26,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 25,
           "mom_change": 1,
           "mom_pct": 4.0,
@@ -5768,17 +5832,17 @@
           "trend": "growing"
         },
         "Hawaii": {
-          "current": 72,
-          "wow_prev": 14,
-          "wow_change": 58,
-          "wow_pct": 414.3,
+          "current": 74,
+          "wow_prev": 71,
+          "wow_change": 3,
+          "wow_pct": 4.2,
           "mom_prev": 14,
-          "mom_change": 58,
-          "mom_pct": 414.3,
+          "mom_change": 60,
+          "mom_pct": 428.6,
           "first_date": "2026-03-19",
           "first": 73,
-          "all_time_change": -1,
-          "all_time_pct": -1.4,
+          "all_time_change": 1,
+          "all_time_pct": 1.4,
           "trend": "growing"
         },
         "Hill Country": {
@@ -5824,31 +5888,31 @@
           "trend": "stable"
         },
         "Lake Geneva": {
-          "current": 23,
-          "wow_prev": 32,
-          "wow_change": -9,
-          "wow_pct": -28.1,
+          "current": 22,
+          "wow_prev": 25,
+          "wow_change": -3,
+          "wow_pct": -12.0,
           "mom_prev": 32,
-          "mom_change": -9,
-          "mom_pct": -28.1,
+          "mom_change": -10,
+          "mom_pct": -31.2,
           "first_date": "2026-03-19",
           "first": 44,
-          "all_time_change": -21,
-          "all_time_pct": -47.7,
+          "all_time_change": -22,
+          "all_time_pct": -50.0,
           "trend": "declining"
         },
         "Lake Of The Ozarks": {
-          "current": 99,
-          "wow_prev": 94,
-          "wow_change": 5,
-          "wow_pct": 5.3,
+          "current": 97,
+          "wow_prev": 99,
+          "wow_change": -2,
+          "wow_pct": -2.0,
           "mom_prev": 94,
-          "mom_change": 5,
-          "mom_pct": 5.3,
+          "mom_change": 3,
+          "mom_pct": 3.2,
           "first_date": "2026-03-19",
           "first": 65,
-          "all_time_change": 34,
-          "all_time_pct": 52.3,
+          "all_time_change": 32,
+          "all_time_pct": 49.2,
           "trend": "growing"
         },
         "Long Beach": {
@@ -5866,18 +5930,18 @@
           "trend": "stable"
         },
         "Mammoth Lakes": {
-          "current": 105,
-          "wow_prev": 105,
-          "wow_change": 0,
-          "wow_pct": 0.0,
+          "current": 99,
+          "wow_prev": 106,
+          "wow_change": -7,
+          "wow_pct": -6.6,
           "mom_prev": 105,
-          "mom_change": 0,
-          "mom_pct": 0.0,
+          "mom_change": -6,
+          "mom_pct": -5.7,
           "first_date": "2026-03-19",
           "first": 103,
-          "all_time_change": 2,
-          "all_time_pct": 1.9,
-          "trend": "stable"
+          "all_time_change": -4,
+          "all_time_pct": -3.9,
+          "trend": "declining"
         },
         "Mesa": {
           "current": 2,
@@ -5895,9 +5959,9 @@
         },
         "Miami": {
           "current": 36,
-          "wow_prev": 35,
-          "wow_change": 1,
-          "wow_pct": 2.9,
+          "wow_prev": 36,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 35,
           "mom_change": 1,
           "mom_pct": 2.9,
@@ -5909,9 +5973,9 @@
         },
         "Monterey Bay Sierra Foothills": {
           "current": 20,
-          "wow_prev": 25,
-          "wow_change": -5,
-          "wow_pct": -20.0,
+          "wow_prev": 20,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 25,
           "mom_change": -5,
           "mom_pct": -20.0,
@@ -5922,17 +5986,17 @@
           "trend": "declining"
         },
         "Nashville": {
-          "current": 85,
-          "wow_prev": 88,
+          "current": 84,
+          "wow_prev": 87,
           "wow_change": -3,
           "wow_pct": -3.4,
           "mom_prev": 88,
-          "mom_change": -3,
-          "mom_pct": -3.4,
+          "mom_change": -4,
+          "mom_pct": -4.5,
           "first_date": "2026-03-19",
           "first": 101,
-          "all_time_change": -16,
-          "all_time_pct": -15.8,
+          "all_time_change": -17,
+          "all_time_pct": -16.8,
           "trend": "declining"
         },
         "Nevada North Lake Tahoe": {
@@ -5992,17 +6056,17 @@
           "trend": "stable"
         },
         "North Georgia Mountains": {
-          "current": 29,
-          "wow_prev": 27,
-          "wow_change": 2,
-          "wow_pct": 7.4,
+          "current": 32,
+          "wow_prev": 28,
+          "wow_change": 4,
+          "wow_pct": 14.3,
           "mom_prev": 27,
-          "mom_change": 2,
-          "mom_pct": 7.4,
+          "mom_change": 5,
+          "mom_pct": 18.5,
           "first_date": "2026-03-19",
           "first": 17,
-          "all_time_change": 12,
-          "all_time_pct": 70.6,
+          "all_time_change": 15,
+          "all_time_pct": 88.2,
           "trend": "growing"
         },
         "Oahu": {
@@ -6035,9 +6099,9 @@
         },
         "Orange Beach": {
           "current": 20,
-          "wow_prev": 22,
-          "wow_change": -2,
-          "wow_pct": -9.1,
+          "wow_prev": 21,
+          "wow_change": -1,
+          "wow_pct": -4.8,
           "mom_prev": 22,
           "mom_change": -2,
           "mom_pct": -9.1,
@@ -6048,24 +6112,24 @@
           "trend": "declining"
         },
         "Orlando": {
-          "current": 166,
-          "wow_prev": 168,
-          "wow_change": -2,
-          "wow_pct": -1.2,
+          "current": 165,
+          "wow_prev": 169,
+          "wow_change": -4,
+          "wow_pct": -2.4,
           "mom_prev": 168,
-          "mom_change": -2,
-          "mom_pct": -1.2,
+          "mom_change": -3,
+          "mom_pct": -1.8,
           "first_date": "2026-03-19",
           "first": 163,
-          "all_time_change": 3,
-          "all_time_pct": 1.8,
+          "all_time_change": 2,
+          "all_time_pct": 1.2,
           "trend": "declining"
         },
         "Palm Beach": {
           "current": 33,
-          "wow_prev": 23,
-          "wow_change": 10,
-          "wow_pct": 43.5,
+          "wow_prev": 33,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 23,
           "mom_change": 10,
           "mom_pct": 43.5,
@@ -6077,9 +6141,9 @@
         },
         "Palm Springs": {
           "current": 29,
-          "wow_prev": 28,
-          "wow_change": 1,
-          "wow_pct": 3.6,
+          "wow_prev": 29,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 28,
           "mom_change": 1,
           "mom_pct": 3.6,
@@ -6091,9 +6155,9 @@
         },
         "Panama City Beach": {
           "current": 41,
-          "wow_prev": 40,
-          "wow_change": 1,
-          "wow_pct": 2.5,
+          "wow_prev": 41,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 40,
           "mom_change": 1,
           "mom_pct": 2.5,
@@ -6105,9 +6169,9 @@
         },
         "Park City": {
           "current": 20,
-          "wow_prev": 21,
-          "wow_change": -1,
-          "wow_pct": -4.8,
+          "wow_prev": 20,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 21,
           "mom_change": -1,
           "mom_pct": -4.8,
@@ -6118,24 +6182,24 @@
           "trend": "declining"
         },
         "Port Aransas North Padre Island": {
-          "current": 26,
-          "wow_prev": 25,
-          "wow_change": 1,
-          "wow_pct": 4.0,
+          "current": 25,
+          "wow_prev": 26,
+          "wow_change": -1,
+          "wow_pct": -3.8,
           "mom_prev": 25,
-          "mom_change": 1,
-          "mom_pct": 4.0,
+          "mom_change": 0,
+          "mom_pct": 0.0,
           "first_date": "2026-03-19",
           "first": 24,
-          "all_time_change": 2,
-          "all_time_pct": 8.3,
-          "trend": "growing"
+          "all_time_change": 1,
+          "all_time_pct": 4.2,
+          "trend": "stable"
         },
         "San Antonio": {
           "current": 2,
-          "wow_prev": 1,
-          "wow_change": 1,
-          "wow_pct": 100.0,
+          "wow_prev": 2,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 1,
           "mom_change": 1,
           "mom_pct": 100.0,
@@ -6174,18 +6238,18 @@
           "trend": "stable"
         },
         "Sea Ranch": {
-          "current": 43,
+          "current": 42,
           "wow_prev": 43,
-          "wow_change": 0,
-          "wow_pct": 0.0,
+          "wow_change": -1,
+          "wow_pct": -2.3,
           "mom_prev": 43,
-          "mom_change": 0,
-          "mom_pct": 0.0,
+          "mom_change": -1,
+          "mom_pct": -2.3,
           "first_date": "2026-03-19",
           "first": 48,
-          "all_time_change": -5,
-          "all_time_pct": -10.4,
-          "trend": "stable"
+          "all_time_change": -6,
+          "all_time_pct": -12.5,
+          "trend": "declining"
         },
         "Smoky Mountains": {
           "current": 59,
@@ -6202,17 +6266,17 @@
           "trend": "stable"
         },
         "South Lake Tahoe": {
-          "current": 86,
-          "wow_prev": 79,
-          "wow_change": 7,
-          "wow_pct": 8.9,
+          "current": 87,
+          "wow_prev": 86,
+          "wow_change": 1,
+          "wow_pct": 1.2,
           "mom_prev": 79,
-          "mom_change": 7,
-          "mom_pct": 8.9,
+          "mom_change": 8,
+          "mom_pct": 10.1,
           "first_date": "2026-03-19",
           "first": 73,
-          "all_time_change": 13,
-          "all_time_pct": 17.8,
+          "all_time_change": 14,
+          "all_time_pct": 19.2,
           "trend": "growing"
         },
         "Southern": {
@@ -6259,9 +6323,9 @@
         },
         "St Augustine": {
           "current": 26,
-          "wow_prev": 24,
-          "wow_change": 2,
-          "wow_pct": 8.3,
+          "wow_prev": 26,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 24,
           "mom_change": 2,
           "mom_pct": 8.3,
@@ -6273,9 +6337,9 @@
         },
         "Vail Valley": {
           "current": 16,
-          "wow_prev": 15,
-          "wow_change": 1,
-          "wow_pct": 6.7,
+          "wow_prev": 16,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 15,
           "mom_change": 1,
           "mom_pct": 6.7,
@@ -6314,17 +6378,17 @@
           "trend": "stable"
         },
         "Grand Welcome Total": {
-          "current": 2497,
-          "wow_prev": 2418,
-          "wow_change": 79,
-          "wow_pct": 3.3,
+          "current": 2492,
+          "wow_prev": 2502,
+          "wow_change": -10,
+          "wow_pct": -0.4,
           "mom_prev": 2418,
-          "mom_change": 79,
-          "mom_pct": 3.3,
+          "mom_change": 74,
+          "mom_pct": 3.1,
           "first_date": "2026-03-19",
           "first": 2127,
-          "all_time_change": 370,
-          "all_time_pct": 17.4,
+          "all_time_change": 365,
+          "all_time_pct": 17.2,
           "trend": "growing"
         },
         "Oceanside Carlsbad Encinitas": {
@@ -6343,9 +6407,9 @@
         },
         "The Ozarks": {
           "current": 418,
-          "wow_prev": 420,
-          "wow_change": -2,
-          "wow_pct": -0.5,
+          "wow_prev": 419,
+          "wow_change": -1,
+          "wow_pct": -0.2,
           "mom_prev": 420,
           "mom_change": -2,
           "mom_pct": -0.5,
@@ -6356,24 +6420,24 @@
           "trend": "declining"
         },
         "Cincinnati And Northern Kentucky": {
-          "current": 148,
-          "wow_prev": 146,
-          "wow_change": 2,
-          "wow_pct": 1.4,
+          "current": 149,
+          "wow_prev": 148,
+          "wow_change": 1,
+          "wow_pct": 0.7,
           "mom_prev": 146,
-          "mom_change": 2,
-          "mom_pct": 1.4,
+          "mom_change": 3,
+          "mom_pct": 2.1,
           "first_date": "2026-08-23",
           "first": 145,
-          "all_time_change": 3,
-          "all_time_pct": 2.1,
+          "all_time_change": 4,
+          "all_time_pct": 2.8,
           "trend": "growing"
         },
         "Columbus": {
           "current": 63,
-          "wow_prev": 61,
-          "wow_change": 2,
-          "wow_pct": 3.3,
+          "wow_prev": 62,
+          "wow_change": 1,
+          "wow_pct": 1.6,
           "mom_prev": 61,
           "mom_change": 2,
           "mom_pct": 3.3,
@@ -6385,9 +6449,9 @@
         },
         "  Central Oregon": {
           "current": 31,
-          "wow_prev": 34,
-          "wow_change": -3,
-          "wow_pct": -8.8,
+          "wow_prev": 32,
+          "wow_change": -1,
+          "wow_pct": -3.1,
           "mom_prev": 34,
           "mom_change": -3,
           "mom_pct": -8.8,
@@ -6398,57 +6462,57 @@
           "trend": "declining"
         },
         "Indianapolis": {
-          "current": 7,
-          "wow_prev": null,
-          "wow_change": null,
-          "wow_pct": null,
+          "current": 8,
+          "wow_prev": 7,
+          "wow_change": 1,
+          "wow_pct": 14.3,
           "mom_prev": null,
           "mom_change": null,
           "mom_pct": null,
           "first_date": "2026-12-13",
           "first": 7,
-          "all_time_change": 0,
-          "all_time_pct": 0.0,
-          "trend": "stable"
+          "all_time_change": 1,
+          "all_time_pct": 14.3,
+          "trend": "growing"
         }
       },
       "growing": [
         {
           "name": "Grand Welcome Total",
-          "current": 2497,
-          "wow_prev": 2418,
-          "wow_change": 79,
-          "wow_pct": 3.3,
+          "current": 2492,
+          "wow_prev": 2502,
+          "wow_change": -10,
+          "wow_pct": -0.4,
           "mom_prev": 2418,
-          "mom_change": 79,
-          "mom_pct": 3.3,
+          "mom_change": 74,
+          "mom_pct": 3.1,
           "first_date": "2026-03-19",
           "first": 2127,
-          "all_time_change": 370,
-          "all_time_pct": 17.4,
+          "all_time_change": 365,
+          "all_time_pct": 17.2,
           "trend": "growing"
         },
         {
           "name": "Hawaii",
-          "current": 72,
-          "wow_prev": 14,
-          "wow_change": 58,
-          "wow_pct": 414.3,
+          "current": 74,
+          "wow_prev": 71,
+          "wow_change": 3,
+          "wow_pct": 4.2,
           "mom_prev": 14,
-          "mom_change": 58,
-          "mom_pct": 414.3,
+          "mom_change": 60,
+          "mom_pct": 428.6,
           "first_date": "2026-03-19",
           "first": 73,
-          "all_time_change": -1,
-          "all_time_pct": -1.4,
+          "all_time_change": 1,
+          "all_time_pct": 1.4,
           "trend": "growing"
         },
         {
           "name": "Palm Beach",
           "current": 33,
-          "wow_prev": 23,
-          "wow_change": 10,
-          "wow_pct": 43.5,
+          "wow_prev": 33,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 23,
           "mom_change": 10,
           "mom_pct": 43.5,
@@ -6460,32 +6524,47 @@
         },
         {
           "name": "South Lake Tahoe",
-          "current": 86,
-          "wow_prev": 79,
-          "wow_change": 7,
-          "wow_pct": 8.9,
+          "current": 87,
+          "wow_prev": 86,
+          "wow_change": 1,
+          "wow_pct": 1.2,
           "mom_prev": 79,
-          "mom_change": 7,
-          "mom_pct": 8.9,
+          "mom_change": 8,
+          "mom_pct": 10.1,
           "first_date": "2026-03-19",
           "first": 73,
-          "all_time_change": 13,
-          "all_time_pct": 17.8,
+          "all_time_change": 14,
+          "all_time_pct": 19.2,
           "trend": "growing"
         },
         {
-          "name": "Lake Of The Ozarks",
-          "current": 99,
-          "wow_prev": 94,
-          "wow_change": 5,
-          "wow_pct": 5.3,
-          "mom_prev": 94,
+          "name": "North Georgia Mountains",
+          "current": 32,
+          "wow_prev": 28,
+          "wow_change": 4,
+          "wow_pct": 14.3,
+          "mom_prev": 27,
           "mom_change": 5,
-          "mom_pct": 5.3,
+          "mom_pct": 18.5,
           "first_date": "2026-03-19",
-          "first": 65,
-          "all_time_change": 34,
-          "all_time_pct": 52.3,
+          "first": 17,
+          "all_time_change": 15,
+          "all_time_pct": 88.2,
+          "trend": "growing"
+        },
+        {
+          "name": "Big Bear Lake Arrowhead",
+          "current": 24,
+          "wow_prev": 23,
+          "wow_change": 1,
+          "wow_pct": 4.3,
+          "mom_prev": 21,
+          "mom_change": 3,
+          "mom_pct": 14.3,
+          "first_date": "2026-03-19",
+          "first": 20,
+          "all_time_change": 4,
+          "all_time_pct": 20.0,
           "trend": "growing"
         },
         {
@@ -6504,41 +6583,56 @@
           "trend": "growing"
         },
         {
-          "name": "Big Bear Lake Arrowhead",
-          "current": 23,
-          "wow_prev": 21,
-          "wow_change": 2,
-          "wow_pct": 9.5,
-          "mom_prev": 21,
-          "mom_change": 2,
-          "mom_pct": 9.5,
+          "name": "Lake Of The Ozarks",
+          "current": 97,
+          "wow_prev": 99,
+          "wow_change": -2,
+          "wow_pct": -2.0,
+          "mom_prev": 94,
+          "mom_change": 3,
+          "mom_pct": 3.2,
           "first_date": "2026-03-19",
-          "first": 20,
-          "all_time_change": 3,
-          "all_time_pct": 15.0,
+          "first": 65,
+          "all_time_change": 32,
+          "all_time_pct": 49.2,
           "trend": "growing"
         },
         {
-          "name": "North Georgia Mountains",
-          "current": 29,
-          "wow_prev": 27,
-          "wow_change": 2,
-          "wow_pct": 7.4,
-          "mom_prev": 27,
+          "name": "Cincinnati And Northern Kentucky",
+          "current": 149,
+          "wow_prev": 148,
+          "wow_change": 1,
+          "wow_pct": 0.7,
+          "mom_prev": 146,
+          "mom_change": 3,
+          "mom_pct": 2.1,
+          "first_date": "2026-08-23",
+          "first": 145,
+          "all_time_change": 4,
+          "all_time_pct": 2.8,
+          "trend": "growing"
+        },
+        {
+          "name": "Big Island",
+          "current": 60,
+          "wow_prev": 57,
+          "wow_change": 3,
+          "wow_pct": 5.3,
+          "mom_prev": 58,
           "mom_change": 2,
-          "mom_pct": 7.4,
+          "mom_pct": 3.4,
           "first_date": "2026-03-19",
-          "first": 17,
-          "all_time_change": 12,
-          "all_time_pct": 70.6,
+          "first": 58,
+          "all_time_change": 2,
+          "all_time_pct": 3.4,
           "trend": "growing"
         },
         {
           "name": "St Augustine",
           "current": 26,
-          "wow_prev": 24,
-          "wow_change": 2,
-          "wow_pct": 8.3,
+          "wow_prev": 26,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 24,
           "mom_change": 2,
           "mom_pct": 8.3,
@@ -6549,26 +6643,11 @@
           "trend": "growing"
         },
         {
-          "name": "Cincinnati And Northern Kentucky",
-          "current": 148,
-          "wow_prev": 146,
-          "wow_change": 2,
-          "wow_pct": 1.4,
-          "mom_prev": 146,
-          "mom_change": 2,
-          "mom_pct": 1.4,
-          "first_date": "2026-08-23",
-          "first": 145,
-          "all_time_change": 3,
-          "all_time_pct": 2.1,
-          "trend": "growing"
-        },
-        {
           "name": "Columbus",
           "current": 63,
-          "wow_prev": 61,
-          "wow_change": 2,
-          "wow_pct": 3.3,
+          "wow_prev": 62,
+          "wow_change": 1,
+          "wow_pct": 1.6,
           "mom_prev": 61,
           "mom_change": 2,
           "mom_pct": 3.3,
@@ -6581,9 +6660,9 @@
         {
           "name": "Destin And Miramar Beach",
           "current": 28,
-          "wow_prev": 27,
-          "wow_change": 1,
-          "wow_pct": 3.7,
+          "wow_prev": 28,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 27,
           "mom_change": 1,
           "mom_pct": 3.7,
@@ -6596,9 +6675,9 @@
         {
           "name": "Franklin",
           "current": 16,
-          "wow_prev": 15,
-          "wow_change": 1,
-          "wow_pct": 6.7,
+          "wow_prev": 16,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 15,
           "mom_change": 1,
           "mom_pct": 6.7,
@@ -6611,9 +6690,9 @@
         {
           "name": "Galveston",
           "current": 36,
-          "wow_prev": 35,
-          "wow_change": 1,
-          "wow_pct": 2.9,
+          "wow_prev": 36,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 35,
           "mom_change": 1,
           "mom_pct": 2.9,
@@ -6626,9 +6705,9 @@
         {
           "name": "Gulf Shores",
           "current": 26,
-          "wow_prev": 25,
-          "wow_change": 1,
-          "wow_pct": 4.0,
+          "wow_prev": 26,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 25,
           "mom_change": 1,
           "mom_pct": 4.0,
@@ -6641,9 +6720,9 @@
         {
           "name": "Miami",
           "current": 36,
-          "wow_prev": 35,
-          "wow_change": 1,
-          "wow_pct": 2.9,
+          "wow_prev": 36,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 35,
           "mom_change": 1,
           "mom_pct": 2.9,
@@ -6671,9 +6750,9 @@
         {
           "name": "Palm Springs",
           "current": 29,
-          "wow_prev": 28,
-          "wow_change": 1,
-          "wow_pct": 3.6,
+          "wow_prev": 29,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 28,
           "mom_change": 1,
           "mom_pct": 3.6,
@@ -6686,9 +6765,9 @@
         {
           "name": "Panama City Beach",
           "current": 41,
-          "wow_prev": 40,
-          "wow_change": 1,
-          "wow_pct": 2.5,
+          "wow_prev": 41,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 40,
           "mom_change": 1,
           "mom_pct": 2.5,
@@ -6699,26 +6778,11 @@
           "trend": "growing"
         },
         {
-          "name": "Port Aransas North Padre Island",
-          "current": 26,
-          "wow_prev": 25,
-          "wow_change": 1,
-          "wow_pct": 4.0,
-          "mom_prev": 25,
-          "mom_change": 1,
-          "mom_pct": 4.0,
-          "first_date": "2026-03-19",
-          "first": 24,
-          "all_time_change": 2,
-          "all_time_pct": 8.3,
-          "trend": "growing"
-        },
-        {
           "name": "San Antonio",
           "current": 2,
-          "wow_prev": 1,
-          "wow_change": 1,
-          "wow_pct": 100.0,
+          "wow_prev": 2,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 1,
           "mom_change": 1,
           "mom_pct": 100.0,
@@ -6731,9 +6795,9 @@
         {
           "name": "Vail Valley",
           "current": 16,
-          "wow_prev": 15,
-          "wow_change": 1,
-          "wow_pct": 6.7,
+          "wow_prev": 16,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 15,
           "mom_change": 1,
           "mom_pct": 6.7,
@@ -6742,30 +6806,60 @@
           "all_time_change": 9,
           "all_time_pct": 128.6,
           "trend": "growing"
+        },
+        {
+          "name": "Indianapolis",
+          "current": 8,
+          "wow_prev": 7,
+          "wow_change": 1,
+          "wow_pct": 14.3,
+          "mom_prev": null,
+          "mom_change": null,
+          "mom_pct": null,
+          "first_date": "2026-12-13",
+          "first": 7,
+          "all_time_change": 1,
+          "all_time_pct": 14.3,
+          "trend": "growing"
         }
       ],
       "declining": [
         {
           "name": "Lake Geneva",
-          "current": 23,
-          "wow_prev": 32,
-          "wow_change": -9,
-          "wow_pct": -28.1,
+          "current": 22,
+          "wow_prev": 25,
+          "wow_change": -3,
+          "wow_pct": -12.0,
           "mom_prev": 32,
-          "mom_change": -9,
-          "mom_pct": -28.1,
+          "mom_change": -10,
+          "mom_pct": -31.2,
           "first_date": "2026-03-19",
           "first": 44,
-          "all_time_change": -21,
-          "all_time_pct": -47.7,
+          "all_time_change": -22,
+          "all_time_pct": -50.0,
+          "trend": "declining"
+        },
+        {
+          "name": "Mammoth Lakes",
+          "current": 99,
+          "wow_prev": 106,
+          "wow_change": -7,
+          "wow_pct": -6.6,
+          "mom_prev": 105,
+          "mom_change": -6,
+          "mom_pct": -5.7,
+          "first_date": "2026-03-19",
+          "first": 103,
+          "all_time_change": -4,
+          "all_time_pct": -3.9,
           "trend": "declining"
         },
         {
           "name": "Monterey Bay Sierra Foothills",
           "current": 20,
-          "wow_prev": 25,
-          "wow_change": -5,
-          "wow_pct": -20.0,
+          "wow_prev": 20,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 25,
           "mom_change": -5,
           "mom_pct": -20.0,
@@ -6773,6 +6867,21 @@
           "first": 35,
           "all_time_change": -15,
           "all_time_pct": -42.9,
+          "trend": "declining"
+        },
+        {
+          "name": "Nashville",
+          "current": 84,
+          "wow_prev": 87,
+          "wow_change": -3,
+          "wow_pct": -3.4,
+          "mom_prev": 88,
+          "mom_change": -4,
+          "mom_pct": -4.5,
+          "first_date": "2026-03-19",
+          "first": 101,
+          "all_time_change": -17,
+          "all_time_pct": -16.8,
           "trend": "declining"
         },
         {
@@ -6791,26 +6900,26 @@
           "trend": "declining"
         },
         {
-          "name": "Nashville",
-          "current": 85,
-          "wow_prev": 88,
-          "wow_change": -3,
-          "wow_pct": -3.4,
-          "mom_prev": 88,
+          "name": "Orlando",
+          "current": 165,
+          "wow_prev": 169,
+          "wow_change": -4,
+          "wow_pct": -2.4,
+          "mom_prev": 168,
           "mom_change": -3,
-          "mom_pct": -3.4,
+          "mom_pct": -1.8,
           "first_date": "2026-03-19",
-          "first": 101,
-          "all_time_change": -16,
-          "all_time_pct": -15.8,
+          "first": 163,
+          "all_time_change": 2,
+          "all_time_pct": 1.2,
           "trend": "declining"
         },
         {
           "name": "  Central Oregon",
           "current": 31,
-          "wow_prev": 34,
-          "wow_change": -3,
-          "wow_pct": -8.8,
+          "wow_prev": 32,
+          "wow_change": -1,
+          "wow_pct": -3.1,
           "mom_prev": 34,
           "mom_change": -3,
           "mom_pct": -8.8,
@@ -6821,11 +6930,41 @@
           "trend": "declining"
         },
         {
+          "name": "Austin",
+          "current": 75,
+          "wow_prev": 76,
+          "wow_change": -1,
+          "wow_pct": -1.3,
+          "mom_prev": 77,
+          "mom_change": -2,
+          "mom_pct": -2.6,
+          "first_date": "2026-03-19",
+          "first": 71,
+          "all_time_change": 4,
+          "all_time_pct": 5.6,
+          "trend": "declining"
+        },
+        {
+          "name": "Carolina Hilton Head Island",
+          "current": 38,
+          "wow_prev": 38,
+          "wow_change": 0,
+          "wow_pct": 0.0,
+          "mom_prev": 40,
+          "mom_change": -2,
+          "mom_pct": -5.0,
+          "first_date": "2026-03-19",
+          "first": 41,
+          "all_time_change": -3,
+          "all_time_pct": -7.3,
+          "trend": "declining"
+        },
+        {
           "name": "Orange Beach",
           "current": 20,
-          "wow_prev": 22,
-          "wow_change": -2,
-          "wow_pct": -9.1,
+          "wow_prev": 21,
+          "wow_change": -1,
+          "wow_pct": -4.8,
           "mom_prev": 22,
           "mom_change": -2,
           "mom_pct": -9.1,
@@ -6836,26 +6975,11 @@
           "trend": "declining"
         },
         {
-          "name": "Orlando",
-          "current": 166,
-          "wow_prev": 168,
-          "wow_change": -2,
-          "wow_pct": -1.2,
-          "mom_prev": 168,
-          "mom_change": -2,
-          "mom_pct": -1.2,
-          "first_date": "2026-03-19",
-          "first": 163,
-          "all_time_change": 3,
-          "all_time_pct": 1.8,
-          "trend": "declining"
-        },
-        {
           "name": "The Ozarks",
           "current": 418,
-          "wow_prev": 420,
-          "wow_change": -2,
-          "wow_pct": -0.5,
+          "wow_prev": 419,
+          "wow_change": -1,
+          "wow_pct": -0.2,
           "mom_prev": 420,
           "mom_change": -2,
           "mom_pct": -0.5,
@@ -6866,41 +6990,26 @@
           "trend": "declining"
         },
         {
-          "name": "Austin",
-          "current": 76,
-          "wow_prev": 77,
+          "name": "Broken Bow",
+          "current": 37,
+          "wow_prev": 38,
           "wow_change": -1,
-          "wow_pct": -1.3,
-          "mom_prev": 77,
+          "wow_pct": -2.6,
+          "mom_prev": 38,
           "mom_change": -1,
-          "mom_pct": -1.3,
+          "mom_pct": -2.6,
           "first_date": "2026-03-19",
-          "first": 71,
+          "first": 32,
           "all_time_change": 5,
-          "all_time_pct": 7.0,
-          "trend": "declining"
-        },
-        {
-          "name": "Carolina Hilton Head Island",
-          "current": 39,
-          "wow_prev": 40,
-          "wow_change": -1,
-          "wow_pct": -2.5,
-          "mom_prev": 40,
-          "mom_change": -1,
-          "mom_pct": -2.5,
-          "first_date": "2026-03-19",
-          "first": 41,
-          "all_time_change": -2,
-          "all_time_pct": -4.9,
+          "all_time_pct": 15.6,
           "trend": "declining"
         },
         {
           "name": "Park City",
           "current": 20,
-          "wow_prev": 21,
-          "wow_change": -1,
-          "wow_pct": -4.8,
+          "wow_prev": 20,
+          "wow_change": 0,
+          "wow_pct": 0.0,
           "mom_prev": 21,
           "mom_change": -1,
           "mom_pct": -4.8,
@@ -6908,6 +7017,21 @@
           "first": 19,
           "all_time_change": 1,
           "all_time_pct": 5.3,
+          "trend": "declining"
+        },
+        {
+          "name": "Sea Ranch",
+          "current": 42,
+          "wow_prev": 43,
+          "wow_change": -1,
+          "wow_pct": -2.3,
+          "mom_prev": 43,
+          "mom_change": -1,
+          "mom_pct": -2.3,
+          "first_date": "2026-03-19",
+          "first": 48,
+          "all_time_change": -6,
+          "all_time_pct": -12.5,
           "trend": "declining"
         }
       ],
@@ -6928,21 +7052,6 @@
           "trend": "stable"
         },
         {
-          "name": "Big Island",
-          "current": 58,
-          "wow_prev": 58,
-          "wow_change": 0,
-          "wow_pct": 0.0,
-          "mom_prev": 58,
-          "mom_change": 0,
-          "mom_pct": 0.0,
-          "first_date": "2026-03-19",
-          "first": 58,
-          "all_time_change": 0,
-          "all_time_pct": 0.0,
-          "trend": "stable"
-        },
-        {
           "name": "Breckenridge",
           "current": 23,
           "wow_prev": 23,
@@ -6955,21 +7064,6 @@
           "first": 29,
           "all_time_change": -6,
           "all_time_pct": -20.7,
-          "trend": "stable"
-        },
-        {
-          "name": "Broken Bow",
-          "current": 38,
-          "wow_prev": 38,
-          "wow_change": 0,
-          "wow_pct": 0.0,
-          "mom_prev": 38,
-          "mom_change": 0,
-          "mom_pct": 0.0,
-          "first_date": "2026-03-19",
-          "first": 32,
-          "all_time_change": 6,
-          "all_time_pct": 18.8,
           "trend": "stable"
         },
         {
@@ -7078,21 +7172,6 @@
           "trend": "stable"
         },
         {
-          "name": "Mammoth Lakes",
-          "current": 105,
-          "wow_prev": 105,
-          "wow_change": 0,
-          "wow_pct": 0.0,
-          "mom_prev": 105,
-          "mom_change": 0,
-          "mom_pct": 0.0,
-          "first_date": "2026-03-19",
-          "first": 103,
-          "all_time_change": 2,
-          "all_time_pct": 1.9,
-          "trend": "stable"
-        },
-        {
           "name": "Mesa",
           "current": 2,
           "wow_prev": 2,
@@ -7183,6 +7262,21 @@
           "trend": "stable"
         },
         {
+          "name": "Port Aransas North Padre Island",
+          "current": 25,
+          "wow_prev": 26,
+          "wow_change": -1,
+          "wow_pct": -3.8,
+          "mom_prev": 25,
+          "mom_change": 0,
+          "mom_pct": 0.0,
+          "first_date": "2026-03-19",
+          "first": 24,
+          "all_time_change": 1,
+          "all_time_pct": 4.2,
+          "trend": "stable"
+        },
+        {
           "name": "Santa Barbara",
           "current": 11,
           "wow_prev": 11,
@@ -7210,21 +7304,6 @@
           "first": 7,
           "all_time_change": -2,
           "all_time_pct": -28.6,
-          "trend": "stable"
-        },
-        {
-          "name": "Sea Ranch",
-          "current": 43,
-          "wow_prev": 43,
-          "wow_change": 0,
-          "wow_pct": 0.0,
-          "mom_prev": 43,
-          "mom_change": 0,
-          "mom_pct": 0.0,
-          "first_date": "2026-03-19",
-          "first": 48,
-          "all_time_change": -5,
-          "all_time_pct": -10.4,
           "trend": "stable"
         },
         {
@@ -7331,27 +7410,333 @@
           "all_time_change": 2,
           "all_time_pct": 16.7,
           "trend": "stable"
-        },
-        {
-          "name": "Indianapolis",
-          "current": 7,
-          "wow_prev": null,
-          "wow_change": null,
-          "wow_pct": null,
-          "mom_prev": null,
-          "mom_change": null,
-          "mom_pct": null,
-          "first_date": "2026-12-13",
-          "first": 7,
-          "all_time_change": 0,
-          "all_time_pct": 0.0,
-          "trend": "stable"
         }
       ]
     }
   },
   "listing_changes": {
     "dates": {
+      "2026-12-27": {
+        "gained": [
+          {
+            "id": 1218,
+            "property_name": "1 Mi to Beach: Cottage w/ Pool Access in Wells",
+            "url": "https://evolve.com/vacation-rentals/us/me/wells/536467",
+            "address": "Grenier Lane",
+            "city": "Wells",
+            "competitor": "Evolve Vacation Rentals",
+            "platform": "evolve",
+            "bedrooms": 2,
+            "date_first_seen": "2026-12-27",
+            "date_last_seen": "2026-12-27",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1215,
+            "property_name": "Kennebunk's Golf and Beach Haven",
+            "url": "https://book.kportconcierge.com/en/5892319/kennebunks-golf-and-beach-haven",
+            "address": "5 minute drive",
+            "city": null,
+            "competitor": "KPort Concierge",
+            "platform": "lodgify",
+            "bedrooms": 4,
+            "date_first_seen": "2026-12-27",
+            "date_last_seen": "2026-12-27",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1219,
+            "property_name": "The Nest at Town Landing | 15 Minutes to Portland",
+            "url": "https://direct.tophostvacationrentals.com/property/TheNestAtTownLanding",
+            "address": "3 Town Landing Road",
+            "city": "Falmouth",
+            "competitor": "TopHost Vacation Rentals",
+            "platform": "hospitable",
+            "bedrooms": 2,
+            "date_first_seen": "2026-12-27",
+            "date_last_seen": "2026-12-27",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1216,
+            "property_name": "Wellington Manor 240",
+            "url": "https://www.vacasa.com/unit/77974",
+            "address": "1762 Post Road",
+            "city": "Wells",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-12-27",
+            "date_last_seen": "2026-12-27",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1217,
+            "property_name": "Footprints in the Sand",
+            "url": "https://www.vacasa.com/unit/48576",
+            "address": "50 Beacon Street",
+            "city": "York",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 4,
+            "date_first_seen": "2026-12-27",
+            "date_last_seen": "2026-12-27",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          }
+        ],
+        "lost": [
+          {
+            "id": 1200,
+            "property_name": "Moongate - Coastal Oceanfront Home with Pool",
+            "url": "https://anchorrealestaterentals.com/en/moongate---coastal-oceanfront-home-with-pool",
+            "address": "7 Fairbourne Ln",
+            "city": "York",
+            "competitor": "Anchor Real Estate Rentals",
+            "platform": "lodgify",
+            "bedrooms": 5,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1199,
+            "property_name": "Luxurious Home By The Beach",
+            "url": "https://www.coastlinevacationrentals.com/luxurious-home-by-the-beach-coastal-home-in-the-heart-of-kpt-orp5b5f957x",
+            "address": "66 South Main Street",
+            "city": "Kennebunkport",
+            "competitor": "Coastline Vacation Rentals",
+            "platform": "ownerrez",
+            "bedrooms": 5,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1206,
+            "property_name": "8 Colby Ave. -  West                    Ocean Park                         $900 min / week",
+            "url": "https://oceanparkrealty.com/details.aspx?propertyid=327897",
+            "address": "8 Colby Ave. -  West",
+            "city": "Old Orchard Beach",
+            "competitor": "Ocean Park Realty",
+            "platform": "oceanpark_custom",
+            "bedrooms": null,
+            "date_first_seen": "2026-04-26",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1207,
+            "property_name": "13 Colby Ave. \"The Ricker\"                    Ocean Park                         $2400 min / week",
+            "url": "https://oceanparkrealty.com/details.aspx?propertyid=327854",
+            "address": "13 Colby Ave",
+            "city": "Old Orchard Beach",
+            "competitor": "Ocean Park Realty",
+            "platform": "oceanpark_custom",
+            "bedrooms": 3,
+            "date_first_seen": "2026-04-26",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1208,
+            "property_name": "6 Tioga Ave. -  East \"Seven Steps\"                    Ocean Park                         $1800 min / week",
+            "url": "https://oceanparkrealty.com/details.aspx?propertyid=327890",
+            "address": "6 Tioga Ave. -  East",
+            "city": "Old Orchard Beach",
+            "competitor": "Ocean Park Realty",
+            "platform": "oceanpark_custom",
+            "bedrooms": 3,
+            "date_first_seen": "2026-04-26",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1201,
+            "property_name": "Cottage 19",
+            "url": "https://www.sanddollarrealestate.com/vacation-rentals/rental/cottage19/",
+            "address": "272 Mills Road Cottage 19",
+            "city": "Kennebunkport",
+            "competitor": "Sand Dollar Real Estate",
+            "platform": "jeanknapp_custom",
+            "bedrooms": 2,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1202,
+            "property_name": "Salty Girl",
+            "url": "https://www.sanddollarrealestate.com/vacation-rentals/rental/saltygirl/",
+            "address": "5 Dyke Road 2",
+            "city": "Kennebunkport",
+            "competitor": "Sand Dollar Real Estate",
+            "platform": "jeanknapp_custom",
+            "bedrooms": 1,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1203,
+            "property_name": "Stones Throw",
+            "url": "https://www.sanddollarrealestate.com/vacation-rentals/rental/stonesthrow/",
+            "address": "14 New Biddeford Rd",
+            "city": "Kennebunkport",
+            "competitor": "Sand Dollar Real Estate",
+            "platform": "jeanknapp_custom",
+            "bedrooms": 2,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1204,
+            "property_name": "MEYK13a",
+            "url": "https://www.vacasa.com/unit/26715",
+            "address": "1 Cappy's Lane",
+            "city": "Kittery",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 4,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1205,
+            "property_name": "MEYK13b",
+            "url": "https://www.vacasa.com/unit/10464",
+            "address": "1 Cappy's Lane",
+            "city": "Kittery",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-03-18",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1209,
+            "property_name": "Steps to Sandy Beach! Oceanfront Old Orchard Gem",
+            "url": "https://www.vacasa.com/unit/1031439",
+            "address": "2 Roussin Street",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1210,
+            "property_name": "&#x27;Beachfront 9&#x27; Condo on Old Orchard Beach",
+            "url": "https://www.vacasa.com/unit/1031440",
+            "address": "1 Roussin Street",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1211,
+            "property_name": "Steps to Sand! Oceanfront Gem in Old Orchard Beach",
+            "url": "https://www.vacasa.com/unit/1031441",
+            "address": "1 Roussin Street",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 1,
+            "date_first_seen": "2026-11-08",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1212,
+            "property_name": "MEWE130",
+            "url": "https://www.vacasa.com/unit/129519",
+            "address": "359 Mile Road",
+            "city": "Wells",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-12-01",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1213,
+            "property_name": "MEYK26",
+            "url": "https://www.vacasa.com/unit/1027322",
+            "address": "312 Ridge Road",
+            "city": "York",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 5,
+            "date_first_seen": "2026-12-06",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          },
+          {
+            "id": 1214,
+            "property_name": "Beachfront Old Orchard Beach Condo w/ Balcony",
+            "url": "https://www.vacasa.com/unit/1031575",
+            "address": "1 Pearl Avenue",
+            "city": "Old Orchard Beach",
+            "competitor": "Vacasa",
+            "platform": "vacasa",
+            "bedrooms": 3,
+            "date_first_seen": "2026-12-20",
+            "date_last_seen": "2026-12-20",
+            "superseded_by_id": null,
+            "flagged_at": null,
+            "is_rename": false
+          }
+        ]
+      },
       "2026-12-20": {
         "gained": [
           {
@@ -7532,9 +7917,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1186,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1187,
@@ -7547,9 +7932,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1187,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1188,
@@ -7562,9 +7947,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1188,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1189,
@@ -7577,9 +7962,9 @@
             "bedrooms": 4,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1189,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1190,
@@ -7592,9 +7977,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1190,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1191,
@@ -7607,9 +7992,9 @@
             "bedrooms": 3,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1191,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1192,
@@ -7622,9 +8007,9 @@
             "bedrooms": 1,
             "date_first_seen": "2026-11-15",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1192,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1193,
@@ -7637,9 +8022,9 @@
             "bedrooms": 3,
             "date_first_seen": "2026-12-01",
             "date_last_seen": "2026-12-13",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1193,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           }
         ]
       },
@@ -7763,9 +8148,9 @@
             "bedrooms": null,
             "date_first_seen": "2026-09-27",
             "date_last_seen": "2026-12-06",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1173,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1174,
@@ -7838,9 +8223,9 @@
             "bedrooms": 3,
             "date_first_seen": "2026-03-18",
             "date_last_seen": "2026-12-06",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1164,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1165,
@@ -7883,9 +8268,9 @@
             "bedrooms": 6,
             "date_first_seen": "2026-06-07",
             "date_last_seen": "2026-12-06",
-            "superseded_by_id": null,
-            "flagged_at": null,
-            "is_rename": false
+            "superseded_by_id": 1170,
+            "flagged_at": "2026-12-27T23:55:19Z",
+            "is_rename": true
           },
           {
             "id": 1175,
@@ -20201,57 +20586,11 @@
       }
     },
     "by_competitor": {
-      "Coastline Vacation Rentals": {
-        "2026-12-20": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-11-08": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-10-18": {
-          "gained": 0,
-          "lost": 2
-        },
-        "2026-10-13": {
-          "gained": 2,
-          "lost": 1
-        },
-        "2026-10-04": {
-          "gained": 1,
-          "lost": 2
-        },
-        "2026-09-27": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-08-30": {
-          "gained": 2,
-          "lost": 0
-        },
-        "2026-07-26": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-06-28": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-06-21": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-05-24": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-05-15": {
-          "gained": 1,
-          "lost": 0
-        }
-      },
       "Evolve Vacation Rentals": {
+        "2026-12-27": {
+          "gained": 1,
+          "lost": 0
+        },
         "2026-12-20": {
           "gained": 1,
           "lost": 0
@@ -20325,60 +20664,102 @@
           "lost": 4
         }
       },
-      "Jean Knapp Rentals": {
-        "2026-12-20": {
-          "gained": 2,
-          "lost": 1
-        },
-        "2026-11-08": {
-          "gained": 0,
-          "lost": 3
-        },
-        "2026-10-13": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-09-20": {
-          "gained": 0,
-          "lost": 2
-        },
-        "2026-09-06": {
-          "gained": 0,
-          "lost": 2
-        },
-        "2026-08-23": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-08-16": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-06-21": {
+      "KPort Concierge": {
+        "2026-12-27": {
           "gained": 1,
           "lost": 0
         },
-        "2026-05-15": {
-          "gained": 3,
+        "2026-11-08": {
+          "gained": 2,
+          "lost": 5
+        },
+        "2026-10-18": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-10-13": {
+          "gained": 0,
+          "lost": 4
+        },
+        "2026-10-04": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-09-20": {
+          "gained": 1,
+          "lost": 2
+        },
+        "2026-09-13": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-09-06": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-08-16": {
+          "gained": 0,
+          "lost": 2
+        },
+        "2026-08-09": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-06-21": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-05-31": {
+          "gained": 1,
           "lost": 0
         },
         "2026-05-04": {
           "gained": 1,
-          "lost": 0
+          "lost": 1
         },
         "2026-04-12": {
-          "gained": 3,
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "TopHost Vacation Rentals": {
+        "2026-12-27": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-12-06": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-11-08": {
+          "gained": 2,
+          "lost": 1
+        },
+        "2026-09-27": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-07-26": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-06-21": {
+          "gained": 1,
           "lost": 0
         }
       },
       "Vacasa": {
+        "2026-12-27": {
+          "gained": 2,
+          "lost": 8
+        },
         "2026-12-20": {
           "gained": 1,
-          "lost": 12
+          "lost": 4
         },
         "2026-12-13": {
           "gained": 0,
-          "lost": 6
+          "lost": 4
         },
         "2026-12-06": {
           "gained": 1,
@@ -20425,29 +20806,11 @@
           "lost": 4
         }
       },
-      "Goose Rocks Beach Rentals": {
-        "2026-12-20": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-12-13": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-11-22": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-11-15": {
-          "gained": 2,
-          "lost": 0
-        },
-        "2026-07-05": {
-          "gained": 0,
-          "lost": 1
-        }
-      },
       "Anchor Real Estate Rentals": {
+        "2026-12-27": {
+          "gained": 0,
+          "lost": 1
+        },
         "2026-12-13": {
           "gained": 1,
           "lost": 0
@@ -20517,44 +20880,68 @@
           "lost": 0
         }
       },
-      "Maine Street Property Management": {
-        "2026-12-13": {
+      "Coastline Vacation Rentals": {
+        "2026-12-27": {
           "gained": 0,
           "lost": 1
         },
-        "2026-11-08": {
-          "gained": 0,
-          "lost": 2
+        "2026-12-20": {
+          "gained": 1,
+          "lost": 0
         },
-        "2026-10-04": {
+        "2026-11-08": {
           "gained": 1,
           "lost": 1
         },
-        "2026-09-20": {
+        "2026-10-18": {
           "gained": 0,
+          "lost": 2
+        },
+        "2026-10-13": {
+          "gained": 2,
           "lost": 1
         },
-        "2026-09-13": {
-          "gained": 0,
-          "lost": 1
+        "2026-10-04": {
+          "gained": 1,
+          "lost": 2
         },
-        "2026-09-06": {
-          "gained": 0,
+        "2026-09-27": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-08-30": {
+          "gained": 2,
+          "lost": 0
+        },
+        "2026-07-26": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-06-28": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-06-21": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-05-24": {
+          "gained": 1,
           "lost": 1
         },
         "2026-05-15": {
           "gained": 1,
           "lost": 0
-        },
-        "2026-04-12": {
-          "gained": 1,
-          "lost": 0
         }
       },
       "Ocean Park Realty": {
+        "2026-12-27": {
+          "gained": 0,
+          "lost": 3
+        },
         "2026-12-13": {
           "gained": 0,
-          "lost": 2
+          "lost": 1
         },
         "2026-12-06": {
           "gained": 0,
@@ -20598,6 +20985,10 @@
         }
       },
       "Sand Dollar Real Estate": {
+        "2026-12-27": {
+          "gained": 0,
+          "lost": 3
+        },
         "2026-12-13": {
           "gained": 0,
           "lost": 2
@@ -20639,6 +21030,108 @@
           "lost": 1
         },
         "2026-07-19": {
+          "gained": 1,
+          "lost": 0
+        }
+      },
+      "Jean Knapp Rentals": {
+        "2026-12-20": {
+          "gained": 2,
+          "lost": 1
+        },
+        "2026-11-08": {
+          "gained": 0,
+          "lost": 3
+        },
+        "2026-10-13": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-09-20": {
+          "gained": 0,
+          "lost": 2
+        },
+        "2026-09-06": {
+          "gained": 0,
+          "lost": 2
+        },
+        "2026-08-23": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-08-16": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-06-21": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-05-15": {
+          "gained": 3,
+          "lost": 0
+        },
+        "2026-05-04": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-04-12": {
+          "gained": 3,
+          "lost": 0
+        }
+      },
+      "Goose Rocks Beach Rentals": {
+        "2026-12-20": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-12-13": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-11-22": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-11-15": {
+          "gained": 2,
+          "lost": 0
+        },
+        "2026-07-05": {
+          "gained": 0,
+          "lost": 1
+        }
+      },
+      "Maine Street Property Management": {
+        "2026-12-13": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-11-08": {
+          "gained": 0,
+          "lost": 2
+        },
+        "2026-10-04": {
+          "gained": 1,
+          "lost": 1
+        },
+        "2026-09-20": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-09-13": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-09-06": {
+          "gained": 0,
+          "lost": 1
+        },
+        "2026-05-15": {
+          "gained": 1,
+          "lost": 0
+        },
+        "2026-04-12": {
           "gained": 1,
           "lost": 0
         }
@@ -20712,28 +21205,6 @@
         },
         "2026-04-12": {
           "gained": 2,
-          "lost": 0
-        }
-      },
-      "TopHost Vacation Rentals": {
-        "2026-12-06": {
-          "gained": 1,
-          "lost": 1
-        },
-        "2026-11-08": {
-          "gained": 2,
-          "lost": 1
-        },
-        "2026-09-27": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-07-26": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-06-21": {
-          "gained": 1,
           "lost": 0
         }
       },
@@ -20817,60 +21288,6 @@
         "2026-05-24": {
           "gained": 1,
           "lost": 0
-        },
-        "2026-04-12": {
-          "gained": 1,
-          "lost": 0
-        }
-      },
-      "KPort Concierge": {
-        "2026-11-08": {
-          "gained": 2,
-          "lost": 5
-        },
-        "2026-10-18": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-10-13": {
-          "gained": 0,
-          "lost": 4
-        },
-        "2026-10-04": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-09-20": {
-          "gained": 1,
-          "lost": 2
-        },
-        "2026-09-13": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-09-06": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-08-16": {
-          "gained": 0,
-          "lost": 2
-        },
-        "2026-08-09": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-06-21": {
-          "gained": 0,
-          "lost": 1
-        },
-        "2026-05-31": {
-          "gained": 1,
-          "lost": 0
-        },
-        "2026-05-04": {
-          "gained": 1,
-          "lost": 1
         },
         "2026-04-12": {
           "gained": 1,
@@ -21037,41 +21454,49 @@
       }
     },
     "by_competitor_summary": {
+      "Evolve Vacation Rentals": {
+        "gained": 21,
+        "lost": 14
+      },
+      "KPort Concierge": {
+        "gained": 9,
+        "lost": 18
+      },
+      "TopHost Vacation Rentals": {
+        "gained": 6,
+        "lost": 3
+      },
+      "Vacasa": {
+        "gained": 140,
+        "lost": 117
+      },
+      "Anchor Real Estate Rentals": {
+        "gained": 20,
+        "lost": 10
+      },
       "Coastline Vacation Rentals": {
         "gained": 13,
-        "lost": 7
+        "lost": 8
       },
-      "Evolve Vacation Rentals": {
-        "gained": 20,
-        "lost": 14
+      "Ocean Park Realty": {
+        "gained": 13,
+        "lost": 13
+      },
+      "Sand Dollar Real Estate": {
+        "gained": 5,
+        "lost": 13
       },
       "Jean Knapp Rentals": {
         "gained": 12,
         "lost": 11
       },
-      "Vacasa": {
-        "gained": 138,
-        "lost": 119
-      },
       "Goose Rocks Beach Rentals": {
         "gained": 3,
         "lost": 3
       },
-      "Anchor Real Estate Rentals": {
-        "gained": 20,
-        "lost": 9
-      },
       "Maine Street Property Management": {
         "gained": 3,
         "lost": 7
-      },
-      "Ocean Park Realty": {
-        "gained": 13,
-        "lost": 11
-      },
-      "Sand Dollar Real Estate": {
-        "gained": 5,
-        "lost": 10
       },
       "Coastal Getaways": {
         "gained": 7,
@@ -21080,10 +21505,6 @@
       "Maine Seaside Rentals": {
         "gained": 8,
         "lost": 13
-      },
-      "TopHost Vacation Rentals": {
-        "gained": 5,
-        "lost": 3
       },
       "Garnsey Brothers": {
         "gained": 5,
@@ -21096,10 +21517,6 @@
       "KMA Property Group": {
         "gained": 11,
         "lost": 2
-      },
-      "KPort Concierge": {
-        "gained": 8,
-        "lost": 18
       },
       "Ocean Dreams Maine": {
         "gained": 15,
@@ -21130,8 +21547,8 @@
         "lost": 4
       }
     },
-    "total_gained": 302,
-    "total_lost": 269,
-    "total_renamed_hidden": 271
+    "total_gained": 307,
+    "total_lost": 274,
+    "total_renamed_hidden": 282
   }
 }
